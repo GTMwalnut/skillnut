@@ -1,6 +1,6 @@
 # Skillnut: GTM and Marketing Skills
 
-41 free GTM and marketing skills by GTM Walnut: ICP and target lists, buying signals, cold email and LinkedIn outreach, CRM and RevOps, automation, dashboards, content and ads.
+42 free GTM and marketing skills by GTM Walnut: ICP and target lists, buying signals, cold email and LinkedIn outreach, CRM and RevOps, automation, dashboards, content and ads.
 
 Each skill is a guided run, built from real client work: it asks a few questions, shows a plan, and does the work with you. Read-only by default; nothing is sent or written without your yes.
 
@@ -30,7 +30,7 @@ The core GTM skills, plus a guide that points you to the right one: ICP, cold ca
 | `gtm-analytics-dashboard` | Design and build a bird's-eye analytics and health dashboard for an entire AI-automated GTM workflow, from intent finding and enrichment to email deliverability: the architecture heartbeat (which sources, APIs, MCP connections and agents are working or broken, which inboxes and LinkedIn senders are connected and warming, whether reps get reply alerts), the funnel (lead volume by source daily, weekly, monthly; fit, dedup and CRM overlap; campaign and channel performance), and reply analytics (positive and negative by campaign, bounces, patterns by location and topic). |
 | `meeting-to-training-doc` | Turns a recorded walkthrough, demo, onboarding call, or training session into a linear, illustrated training document. |
 
-### GTM Engineering: Outbound Pipeline (18)
+### GTM Engineering: Outbound Pipeline (19)
 
 Everything from the market list to the booked meeting: targeting, buying signals, copy, campaign upload, deliverability and replies.
 
@@ -44,6 +44,7 @@ Everything from the market list to the booked meeting: targeting, buying signals
 | `account-activity-surge` | Find the accounts that are heating up while nobody works them, in three modules. |
 | `signal-to-crm-prospecting` | Runs a scheduled prospecting routine end to end: monitors chosen sources (websites, registries, news feeds, publications, job boards) for a trigger signal, qualifies the companies behind each signal against an ideal customer profile (ICP), dedupes against the CRM, creates the new companies in HubSpot with full field mapping and territory-based owners, finds the right people at each company through a data-provider waterfall (Clay, ZoomInfo, Prospeo, Oxygen), finds verified work emails, creates and links the contacts, and posts a short totals-only summary to a team Slack channel through a bot, with review items sent privately. |
 | `reo-to-email-bison-and-heyreach` | Turns fresh Reo.dev developer-intent signals (GitHub repos, website, docs, LinkedIn) into outreach: pulls everyone new since the last batch, drops excluded signals and anyone already contacted (live campaigns, earlier batches, HubSpot, do-not-contact list, sender networks), applies the ICP plus seniority and account-tier gates, normalizes names, writes openers from each person's own signal, verifies emails, loads the running Email Bison and HeyReach campaigns, verifies the load, catches job changers, logs the batch. |
+| `champion-change-campaign` | Build a Champion Change (job-change) prospect list from your CRM, read-only. |
 | `copywriting-messaging` | The one copywriting skill for cold outreach, in six modules run alone or together. |
 | `proof-points-by-industry` | Turn a pile of case studies into an industry-indexed proof matrix, then pull the right proof into outreach so a pharma prospect hears a pharma story and a bank hears a bank story. |
 | `campaign-send-checklist` | One pre-send check for a campaign list, in five modules run alone or together, removing people first and polishing last. |

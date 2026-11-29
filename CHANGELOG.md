@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.2
+
+- New skill: champion-change-campaign. Finds past champions from CRM deals who have moved to a new company, with their new title and verified email, read-only.
+
 ## 0.2.1
 
 - Plugin file lists the repository, documentation, support, privacy and terms links.

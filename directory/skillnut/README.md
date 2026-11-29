@@ -69,7 +69,7 @@ The systems behind the selling: CRM setup in HubSpot or Attio, scoring and attri
 
 ## More skills
 
-3 more skills run small scripts or use API keys you set up, so they ship only in the full set on GitHub: `account-activity-surge`, `signal-to-crm-prospecting`, `long-video-to-youtube-shorts`. Get them all at https://skills.gtmwalnut.com or https://github.com/gtmwalnut/skillnut.
+4 more skills run small scripts or use API keys you set up, so they ship only in the full set on GitHub: `account-activity-surge`, `signal-to-crm-prospecting`, `champion-change-campaign`, `long-video-to-youtube-shorts`. Get them all at https://skills.gtmwalnut.com or https://github.com/gtmwalnut/skillnut.
 
 ## What this plugin runs, sends or fetches
 

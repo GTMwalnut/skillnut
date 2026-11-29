@@ -85,6 +85,7 @@ Close with one line: *"Come back here any time you are not sure which skill to r
 | account-activity-surge | Finds the accounts that are heating up while nobody works them |
 | signal-to-crm-prospecting | A scheduled prospecting routine: watches chosen sources for a trigger signal and qualifies the companies behind it |
 | reo-to-email-bison-and-heyreach | Turns Reo.dev developer-intent signals into email and LinkedIn outreach in Email Bison and HeyReach |
+| champion-change-campaign | Finds past champions from CRM deals who have moved to a new company, with their new title and verified email, read-only |
 | copywriting-messaging | The cold outreach copy skill: positioning, research-backed openers, emails and LinkedIn messages |
 | proof-points-by-industry | Turns case studies into an industry proof matrix and pulls the right proof into outreach |
 | cold-call-openers | Nine word-for-word openers by prep level, delivery rules, a two-week A/B test |
@@ -118,7 +119,7 @@ Close with one line: *"Come back here any time you are not sure which skill to r
 
 **Menu to skills:**
 - A: icp-builder, tam-list-builder, outbound-targeting, icp-fit-filter, email-data-provider-waterfall, local-business-outbound.
-- B: buying-signals-playbook, account-activity-surge, signal-to-crm-prospecting, reo-to-email-bison-and-heyreach.
+- B: buying-signals-playbook, account-activity-surge, signal-to-crm-prospecting, reo-to-email-bison-and-heyreach, champion-change-campaign.
 - C: copywriting-messaging, proof-points-by-industry, cold-call-openers, sales-call-insights.
 - D: crm-overlap-check, campaign-send-checklist, email-and-linkedin-sequencer-lead-upload, email-linkedin-orchestrator, email-deliverability-metrics-and-dashboard, ai-responder.
 - E: conference-outreach.
