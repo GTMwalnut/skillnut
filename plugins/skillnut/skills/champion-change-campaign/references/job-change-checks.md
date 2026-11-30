@@ -59,3 +59,8 @@ Never guess. If no tool confirms the current job, it is Unknown.
 - **Reseller and partner deals can point to many unrelated companies.** Don't let a deal name alone pull a contact into the target industry.
 - **CRM company names have duplicates and regional records.** Always check by domain and several name variants before saying "Not in CRM".
 - **Clay over direct MCP-over-HTTP can fail with 401.** A proxy credential doesn't cover MCP OAuth. Run Clay through the connected MCP tool in sub-agents instead.
+- **A move to the old company's parent is not a move.** For example, a CFO who took a board seat at the holding company still counts as the same company under the rename/parent rule. If you're not sure, list the person for the user instead of counting them.
+- **CRMs hold wrong LinkedIn URLs.** Stored URLs can point to a stranger with the same name. Check the profile's history before trusting a CRM URL, just as you would a waterfall result.
+- **A first-name email (for example ryan@company) can belong to someone else.** Reject a finder's email when the person's name doesn't match beyond the first name.
+- **Loose name matching against the CRM gives false hits.** One example is a short company name matching a longer one that contains it. Match new companies by domain, or by exact name plus the CRM's own search.
+- **Say how each verdict was checked.** For every person, record whether the move came from a live LinkedIn profile pull or from a provider's history, and report that split. When the user asks "did you check their profile?", the answer should already be in the file.
