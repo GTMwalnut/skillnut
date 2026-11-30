@@ -267,6 +267,8 @@ footer .made svg { height: 22px; width: auto; }   /* GTM Walnut wordmark keeps i
 .nav ul { align-items: center; }
 .nav ul a.back-main { display: inline-flex; align-items: center; height: 30px; padding: 0 12px; font-size: 13px; font-weight: 500; border-radius: 8px; box-shadow: inset 0 0 0 1px var(--mist); background: #fff; }
 .nav ul a.back-main:hover { opacity: 1; box-shadow: inset 0 0 0 1px var(--ink); }
+.back-main-m { display: none; align-items: center; height: 32px; padding: 0 10px; font-size: 13px; font-weight: 500; color: var(--ink); text-decoration: none; border-radius: 8px; box-shadow: inset 0 0 0 1px var(--mist); background: #fff; white-space: nowrap; }
+@media (max-width: 960px) { .back-main-m { display: inline-flex; } }
 </style>
 <script>document.documentElement.classList.add("js")</script>
 </head>
@@ -279,6 +281,7 @@ footer .made svg { height: 22px; width: auto; }   /* GTM Walnut wordmark keeps i
     </a>
     <nav aria-label="Sections"><ul><li><a href="#shelf">Skills</a></li><li><a href="#trust">Safety</a></li><li><a href="#faq">FAQ</a></li><li><a class="back-main" href="https://www.gtmwalnut.com/">&larr; Main website</a></li></ul></nav>
     <div class="act">
+      <a class="back-main-m" href="https://www.gtmwalnut.com/">&larr; Main site</a>
       <a class="pill pill-line pill-sm" href="https://github.com/gtmwalnut/skillnut">GitHub</a>
       <a class="pill pill-ember pill-sm" href="#get">Install free</a>
     </div>
