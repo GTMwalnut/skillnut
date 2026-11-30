@@ -3,10 +3,13 @@
 *.key
 *.pem
 *api*key*
-*API*
+*apikey*
 *secret*
 *token*
-*recovery*
+*recovery-code*
+*recovery_code*
+*recovery-key*
+*recovery_key*
 *credentials*
 settings.local.json
 .claude/
