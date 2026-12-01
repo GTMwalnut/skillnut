@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.2.5
+
+- New skill: client-case-study-builder. Turns client work into a publishable case study, with a fact-check table and a client-leak check.
+- New skill: construction-project-outreach. Turns construction project-bid exports into email and LinkedIn outreach to owners, architects and general contractors.
+- New skill: outbound-meetings-forecast. Forecasts meetings against a commitment from live email and LinkedIn numbers, with the gap and how to close it.
+- campaign-send-checklist: a Pipeline mode for automated flows (always-on gates, a live-campaign audit, an incident playbook), plus two company-name fixes.
+- n8n-gtme-playbooks: a one-off reply-stop sweep, a duplicate-campaign audit, opt-out sync, and notes for Instantly and Lemlist.
+- email-and-linkedin-sequencer-lead-upload: moving live LinkedIn campaigns to a new tool or a new sender.
+- skillnut-start: the guide lists the three new skills.
+
 ## 0.2.4
 
 - champion-change-campaign: lessons from a live run.

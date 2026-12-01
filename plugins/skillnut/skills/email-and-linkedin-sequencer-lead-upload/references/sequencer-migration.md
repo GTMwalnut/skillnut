@@ -2,6 +2,8 @@
 
 Read this before the first write of a Migrate run. It covers three jobs that look different but run the same way: moving leads from one sequencer to another, moving them from one campaign to another, and loading a one-time list that never went through your normal pipeline.
 
+Moving a **running LinkedIn campaign** to another LinkedIn tool, or to another sender, has its own file: `linkedin-migration.md`. The rules below still apply to it.
+
 ## The one rule
 
 **Leads never move tool to tool directly. They always go through your central lead table first.**

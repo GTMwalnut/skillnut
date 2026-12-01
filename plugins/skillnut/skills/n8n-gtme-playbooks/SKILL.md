@@ -1,6 +1,6 @@
 ---
 name: n8n-gtme-playbooks
-description: "Builds and runs n8n lead-ops automations for outbound through Claude, from zero to live, even for first-time n8n users: n8n Cloud setup, the MCP link to Claude, credentials for every tool, and four playbooks. 1, reply alerts in Slack or Teams from Email Bison or HeyReach, tagging the sender's owner, with LinkedIn replies caught within 5 minutes. 2, the cross-channel stop plus a daily stop sweep. 3, reply classification with Claude Haiku guided by a shared Reply examples table, writing lead tags back. 4, account controls: company pause, daily Salesloft and HubSpot conflict check, a whole-client pause with a resume plan, and customer blacklisting at company and lead level, sister brands included. Everything that changes data starts as a dry run. Trigger for n8n reply alerts, lead tagging, teaching the classifier, cross-channel stops, pausing a company or a whole client, blacklisting a customer, n8n credentials or webhooks for Email Bison or HeyReach, or why an alert did not fire, came late or came twice."
+description: "Builds and runs n8n lead-ops automations for outbound through Claude, from zero to live: n8n Cloud setup, the MCP link to Claude, credentials for every tool, and four playbooks. 1, reply alerts in Slack or Teams from Email Bison or HeyReach, tagging the sender's owner, with LinkedIn replies caught within 5 minutes. 2, the cross-channel stop plus a daily stop sweep, a duplicate-campaign audit and opt-out sync. 3, reply classification with Claude Haiku guided by a shared Reply examples table, writing lead tags back. 4, account controls: company pause, daily Salesloft and HubSpot conflict check, a whole-client pause with a resume plan, and customer blacklisting at company and lead level, sister brands included. Every write starts as a dry run. Trigger for n8n reply alerts, lead tagging, teaching the classifier, cross-channel stops, pausing a company or a whole client, blacklisting a customer, n8n credentials or webhooks for Email Bison or HeyReach, or why an alert did not fire, came late or came twice."
 ---
 
 # n8n GTME Playbooks: lead alerts, reply classification and campaign controls, from zero to live
@@ -49,7 +49,7 @@ Where something was only assumed and never tested, it is marked **UNVERIFIED**. 
 4. The inputs checklist: what Claude needs from you for a new client
 5. Tags: how your lead tags are used, exact spelling, and what if a tag does not exist
 6. PLAYBOOK 1: Lead alerts (Slack / Teams)
-7. PLAYBOOK 2: Cross-channel stop ("Stop Outreach") and the daily stop sweep
+7. PLAYBOOK 2: Cross-channel stop ("Stop Outreach") and the daily stop sweep, plus the one-off sweep, duplicate audit, opt-out sync and other tools (7.11)
 8. PLAYBOOK 3: Reply classification with Claude Haiku (the Reply examples table, and the silenced-replies digest)
 9. PLAYBOOK 4: Account-level controls (Company Pause, Daily Conflict Check, whole-client pause, customer and sister-brand blacklisting)
 10. Add-ons: email forward, bot sender, Teams, link previews, the 5-minute LinkedIn poller (Cloudflare Worker)
@@ -763,6 +763,17 @@ Each list is capped at 15 names plus "...and N more". On a clean day it says: "N
 - To test the matching without posting, disable the DM node, run it manually, read the `LinkedIn repliers` and `Bison search` outputs, then re-enable the DM node.
 
 **Going live:** after the owner has read a day or two of DMs, enable the two stop nodes, set `dry_run:false` and Publish. Claude then checks the first live run itself.
+
+## 7.11 One-off sweep, duplicate audit, opt-out sync and other tools (on request)
+
+**Goal:** cover what the live stop and the daily sweep do not. Full steps in `references/reply-stop-sweep-and-duplicates.md`; load it before the first step.
+
+- **One-off sweep.** Claude lists everyone who replied on one channel and is still live on the other, for any window, and stops them on the owner's go. It runs through the tools' APIs, so it works before any n8n workflow exists.
+- **Duplicate audit (one live campaign per contact).** Finds people live in two running campaigns or under two senders. Keep the copy furthest along (messaged, then accepted, then invited, then imported); if tied, the one that fits the routing rule; if still tied, the older one. Pause the rest. Run it before launching any draft campaign. Never unattended: choosing the copy needs a person.
+- **Opt-out sync.** Every unsubscribe and "remove me" from any tool is applied in every tool and added to the do-not-contact list.
+- **Other tools.** The same stop for Instantly (email) and Lemlist (LinkedIn), by webhook or a 15-minute poll.
+- **Two rules that prevent accidents:** read pause state from the activity feed where the export leaves it blank, and never match a stop or a patch on email when the email can be blank.
+- **Stop or pause, never delete or remove a lead:** removal can wipe its history.
 
 ---
 

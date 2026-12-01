@@ -111,6 +111,8 @@ Campaign leads carry `leadConnectionStatus` (None, ConnectionSent, ConnectionAcc
 - **Enrichment on import.** HeyReach looks every uploaded profile up on LinkedIn and overwrites `firstName`, `lastName`, `companyName`, `position`, `location` and `profileUrl` with what it finds. Member-id URLs become vanity URLs. Your normalized names survive only inside custom variables.
 - **Duplicates on re-upload.** Because the stored URL changes, re-sending a lead under its original URL adds a second record. Walk the list, map `customEmailAddress` to the current `profileUrl`, and re-send with that. Match to the source CSV by email, never by URL.
 - **Read-back timing.** A list walk immediately after a large update can still show the previous values on a few rows; wait 30 seconds before the QC walk.
+- **Silently dropped leads.** Two cases were seen on a later build, with no error returned: a Sales Navigator URL (`/sales/lead/...`), which must be converted to `/in/<member id>` first, and a lead with a blank last name (send "-" and the tool fills the scraped name). Count the list after every upload; the count in the add-to-list response can be wrong, so recount after the read-back wait.
+- **Shared quotas.** Profile-visit steps and "is in network" checks share daily quotas with the rest of the sequence. A saturated quota silently stops the first message going to people who accepted. Watch for accepted people with no first message after two working days.
 - **The UI is the user's editor.** Trees, fallbacks, greetings and delays change there between calls. Always GET before UpdateSequence, and treat the UI version as the template when asked to replicate it.
 
 ## Known error signatures

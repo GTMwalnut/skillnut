@@ -6,14 +6,14 @@
   },
   "metadata": {
     "description": "Skillnut: GTM and Marketing Skills by GTM Walnut",
-    "version": "0.2.4"
+    "version": "0.2.5"
   },
   "plugins": [
     {
       "name": "skillnut",
       "source": "./plugins/skillnut",
-      "description": "42 free GTM and marketing skills by GTM Walnut: ICP and target lists, buying signals, cold email and LinkedIn outreach, CRM and RevOps, automation, dashboards, content and ads.",
-      "version": "0.2.4",
+      "description": "45 free GTM and marketing skills by GTM Walnut: ICP and target lists, buying signals, cold email and LinkedIn outreach, CRM and RevOps, automation, dashboards, content and ads.",
+      "version": "0.2.5",
       "author": {
         "name": "Prashant Mantri"
       }

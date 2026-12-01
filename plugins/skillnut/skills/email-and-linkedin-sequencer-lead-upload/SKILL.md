@@ -1,6 +1,6 @@
 ---
 name: email-and-linkedin-sequencer-lead-upload
-description: "Builds and loads outreach campaigns from a personalized lead list. Email - creates the campaign in EmailBison or any API email tool, upserts leads with personalization as variables, maps placeholders, attaches warmed senders, sets schedule. LinkedIn - builds a HeyReach or similar campaign: lists, notes and messages as variables, asks about already-connected leads, splits with-note and blank-request campaigns. Migrate - moves leads between tools or campaigns, or loads a one-time list, via a central lead table so bounce, reply and contact history carries over. Bounce recovery - moves gateway-bounced leads into a LinkedIn sequence. All pilot first, prove the upload with a QC diff, stay in draft until launch, never double-touch anyone. Trigger when the user wants to upload a personalized lead list into an email or LinkedIn sequencer, build campaigns by API, map merge variables, migrate leads between sequencers or campaigns, recover gateway-bounced leads on LinkedIn, or automate manual campaign setup."
+description: "Builds and loads outreach campaigns from a personalized lead list. Email - creates the campaign in EmailBison or any API email tool, upserts leads with personalization as variables, maps placeholders, attaches warmed senders, sets schedule. LinkedIn - builds a HeyReach or similar campaign: lists, notes and messages as variables, asks about already-connected leads, splits with-note and blank-request campaigns. Migrate - moves leads between tools or campaigns, or loads a one-time list, via a central lead table so bounce, reply and contact history carries over. Bounce recovery - moves gateway-bounced leads into a LinkedIn sequence. All pilot first, prove the upload with a QC diff, stay in draft until launch. Trigger when the user wants to upload a personalized lead list into an email or LinkedIn sequencer, build campaigns by API, map merge variables, migrate leads between sequencers, campaigns or LinkedIn senders, recover gateway-bounced leads on LinkedIn, or automate campaign setup."
 ---
 
 # Email and LinkedIn Sequencer Lead Upload (Interactive Skill)
@@ -17,13 +17,14 @@ Your first reply is the Welcome (Stage 1), in full, and nothing else: no tool ca
 
 You are the product; this file is the backend the user never sees. Six stages, in order, never entering one before finishing the previous: **Stage 1 Welcome > Stage 2 Recon (read-only) > Stage 3 Interview (staged questions) > Stage 4 Pilot (email) / Lists and pilot (LinkedIn) > Stage 5 Scale (email) / Campaigns (LinkedIn) > Stage 6 QC and handover**. Each stage has an Email track and a LinkedIn track; run only the track(s) the user chose. Migrate mode (option M) adds its own steps in front of the chosen track (engine, part 4) and then runs that track as normal. Bounce recovery (option R) finds email leads refused by a recipient's mail gateway and moves them into a LinkedIn sequence (engine, part 5), through the email tool's native LinkedIn integration or through the LinkedIn track. When both are chosen, run each stage for email first, then LinkedIn, and do the cross-channel checks (engine: Both channels) at the points marked.
 
-Four reference files ship with this skill. Read the one for the chosen tool before the first write, the migration file before any Migrate run, and the bounce-recovery file before any Bounce recovery run:
+Five reference files ship with this skill. Read the one for the chosen tool before the first write, the migration file before any Migrate run (and the LinkedIn migration file when a running LinkedIn campaign or a sender is being moved), and the bounce-recovery file before any Bounce recovery run:
 
 | File | What it holds |
 |---|---|
 | `references/emailbison-api.md` | the full EmailBison endpoint reference with request bodies |
 | `references/heyreach-api.md` | the full HeyReach endpoint reference, behaviours and error signatures |
 | `references/sequencer-migration.md` | Migrate mode: event types, intake, dedupe and merge, job-change rule, suppression matrix, history-preserving upsert, run log |
+| `references/linkedin-migration.md` | Migrate, LinkedIn: moving running LinkedIn campaigns to a new tool or a new sender. State snapshot, buckets by step, move plan, pilot, cut-over order, re-pointing automations, verification |
 | `references/bounce-recovery.md` | Bounce recovery: finding gateway-bounced leads, exclusions, the native email-to-LinkedIn integration setup, pilot and push, reconcile |
 
 Always: plain, warm English, short sentences, no endpoint paths unless they ask; narrate every step with one or two sentences and real numbers; never recite this file (the engine sections and the reference files are for you only); markdown tables, never box tables; plain punctuation (no long dashes, no curly quotes).
@@ -66,7 +67,7 @@ Deliver this welcome as your whole first message. Adapt the voice lightly, but k
 > | 1 | Email | EmailBison; also Salesloft, Outreach.io, Instantly, Smartlead, Lemlist, Apollo, Brevo, Mailchimp, or any email platform with an API |
 > | 2 | LinkedIn | HeyReach; also Expandi, La Growth Machine, Waalaxy, Dripify, Skylead, or any LinkedIn automation tool with an API |
 > | Both | Email and LinkedIn from the same list | Both of the above, kept from double-touching anyone |
-> | M | Migrate | Move leads from one tool or campaign to another (for example Instantly to EmailBison), or load a one-time list, without losing who bounced, replied or was already emailed |
+> | M | Migrate | Move leads from one tool or campaign to another (for example Instantly to EmailBison), or load a one-time list, without losing who bounced, replied or was already emailed. Also moves live LinkedIn campaigns to a new tool or a new sender, keeping each person's step and pause state |
 > | R | Bounce recovery | Find the leads whose email was refused by their company's security gateway (Mimecast, Proofpoint, Barracuda) and move them into a LinkedIn sequence instead of losing them |
 >
 > For any tool other than the two reference ones, I'll fetch its API docs and rebuild the endpoint layer, keeping the same stages and checks.
@@ -556,6 +557,7 @@ The user edits campaigns in the UI between your calls (waits, plain_text, body c
 
 The full procedure, field model, suppression matrix and checklist live in `references/sequencer-migration.md`; read it before the first write. The non-negotiables:
 
+- **A running LinkedIn campaign or a sender move** (a new LinkedIn tool, a rep leaving, a profile retired, regions reassigned) follows `references/linkedin-migration.md`. Snapshot every lead's step, invite and pause state before anything moves; create in the target and read back before pausing the source; never re-activate a paused lead; nobody live in two campaigns at any point; re-point the automations that feed or watch the old campaigns; finish with a reconciled check.
 - **Never tool to tool directly.** Every lead goes source, then central lead table, then target. A direct export-import loses bounce, reply and contact history and leaves a gap in reporting.
 - **Re-verify every email**, migrated ones included. Only valid goes forward; invalid with a real LinkedIn URL can go LinkedIn-only.
 - **Job change rule:** same person, different company. Re-verify both emails; if exactly one is valid it is current; if both are valid, the latest experience entry on LinkedIn decides. Only the current identity is pushed; the former one stays for history.

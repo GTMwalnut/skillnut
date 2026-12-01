@@ -1,6 +1,6 @@
 # GTM Engineering Skills
 
-38 free GTM and marketing skills by GTM Walnut: ICP and target lists, buying signals, cold email and LinkedIn outreach, CRM and RevOps, automation, dashboards, content and ads.
+39 free GTM and marketing skills by GTM Walnut: ICP and target lists, buying signals, cold email and LinkedIn outreach, CRM and RevOps, automation, dashboards, content and ads.
 
 Each skill is a guided run, built from real client work: it asks a few questions, shows a plan, and does the work with you. Read-only by default; nothing is sent or written without your yes.
 
@@ -46,7 +46,7 @@ Everything from the market list to the booked meeting: targeting, buying signals
 | `ai-responder` | Handle everything that happens after a cold email or LinkedIn message is sent, as a drafts-only AI responder with a human approving every send. |
 | `campaign-reply-insights` | Analyzes cold email and LinkedIn campaign replies to learn what is working, and makes sure good replies get answered. |
 
-### GTM Engineering & RevOps (14)
+### GTM Engineering & RevOps (15)
 
 The systems behind the selling: CRM setup in HubSpot or Attio, scoring and attribution, n8n and agent automations, GTM strategy and growth programs.
 
@@ -57,7 +57,7 @@ The systems behind the selling: CRM setup in HubSpot or Attio, scoring and attri
 | `lead-and-account-scoring` | Score and prioritise leads and accounts from your own CRM deal history (HubSpot, Attio or any CRM with an API or export), in five modules. |
 | `lead-attribution-analysis` | Reconstructs the full multi-channel touch history for a set of target accounts to show what sequence of steps leads to a first appointment, and what happens to an account after a deal is lost. |
 | `crm-outreach-sync-and-manual-upload` | Syncs email and LinkedIn outreach activity from sequencing tools (Email Bison, HeyReach, Instantly, Smartlead, Expandi) into a CRM (HubSpot, Salesforce, Attio, GoHighLevel, Close, Pipedrive) by API: creates or reuses the contact, attaches it to the right company, fills only empty fields, and logs each touch (sends, replies, forwards, invites, acceptances, messages) as a dated activity with direction. |
-| `n8n-gtme-playbooks` | Builds and runs n8n lead-ops automations for outbound through Claude, from zero to live, even for first-time n8n users: n8n Cloud setup, the MCP link to Claude, credentials for every tool, and four playbooks. |
+| `n8n-gtme-playbooks` | Builds and runs n8n lead-ops automations for outbound through Claude, from zero to live: n8n Cloud setup, the MCP link to Claude, credentials for every tool, and four playbooks. |
 | `gtm-automations` | Pick and build the highest-leverage GTM automations from a catalog of thirteen: intent-based campaigns, human-in-the-loop outreach off website deanonymization, Slack approvals, social listening, local-business scraping, AI-agent orchestration, the LLM upgrade, AI note-taking, prompt-based list building, domain and inbox infrastructure, AI-native CRM workflows, flag-triggered phone and LinkedIn enrichment on the CRM via Clay, and CRM records pushed into HeyReach for LinkedIn connection requests, naming real tools for each (Clay, n8n, HeyReach, Instantly and many more). |
 | `claude-code-outbound-pipeline` | Run a whole outbound campaign from Claude Code through APIs, from one brief. |
 | `crm-agent-autopilot` | Sets up an AI agent to run recurring CRM jobs on its own, safely, one module at a time. |
@@ -66,10 +66,11 @@ The systems behind the selling: CRM setup in HubSpot or Attio, scoring and attri
 | `linkedin-ads-program` | Plan, launch and run a B2B LinkedIn Ads program end to end, in five modules. |
 | `partner-and-creator-programs` | Build and run a partner and affiliate program and a creator program for a B2B SaaS company, or the agency running its growth, in seven modules. |
 | `agency-back-office` | Run the contracts and the money admin of a small GTM, outbound or RevOps agency or consultancy, in eight modules. |
+| `client-case-study-builder` | Turns a finished or running client engagement into a publishable case study, built from evidence rather than memory. |
 
 ## More skills
 
-4 more skills run small scripts or use API keys you set up, so they ship only in the full set on GitHub: `account-activity-surge`, `signal-to-crm-prospecting`, `champion-change-campaign`, `long-video-to-youtube-shorts`. Get them all at https://skills.gtmwalnut.com or https://github.com/gtmwalnut/skillnut.
+6 more skills run small scripts or use API keys you set up, so they ship only in the full set on GitHub: `account-activity-surge`, `signal-to-crm-prospecting`, `champion-change-campaign`, `construction-project-outreach`, `outbound-meetings-forecast`, `long-video-to-youtube-shorts`. Get them all at https://skills.gtmwalnut.com or https://github.com/gtmwalnut/skillnut.
 
 ## What this plugin runs, sends or fetches
 

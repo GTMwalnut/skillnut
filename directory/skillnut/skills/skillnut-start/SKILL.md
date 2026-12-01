@@ -44,8 +44,8 @@ Only recommend the skills in the catalogue below, and never name a skill that is
 > | E | Turn conferences, webinars and events into meetings |
 > | F | Set up, clean up or score your CRM (HubSpot, Attio and others) |
 > | G | Automate GTM work (n8n, Claude Code, AI agents) |
-> | H | See what is working: dashboards, attribution, reply analysis |
-> | I | Content and ads: LinkedIn posts and ads, YouTube Shorts, training docs |
+> | H | See what is working: dashboards, attribution, reply analysis, meetings forecast |
+> | I | Content and ads: LinkedIn posts and ads, case studies, YouTube Shorts, training docs |
 > | J | Plan and grow: GTM strategy, partner programs, agency admin |
 >
 > Reply with a letter, or just describe it in a sentence.
@@ -81,6 +81,7 @@ Close with one line: *"Come back here any time you are not sure which skill to r
 | icp-fit-filter | Strips non-buyers out of a campaign list, keeping only the companies and people that match the ICP |
 | email-data-provider-waterfall | Tests email and contact data providers fairly, sets their order, then runs the waterfall on the full list |
 | local-business-outbound | Cold email for local businesses found through Google listings (restaurants, shops, clinics, trades) |
+| construction-project-outreach | Turns construction project-bid exports into email and LinkedIn outreach to owners, architects and general contractors |
 | buying-signals-playbook | Works out the events that mean an account is ready to buy, then runs them |
 | account-activity-surge | Finds the accounts that are heating up while nobody works them |
 | signal-to-crm-prospecting | A scheduled prospecting routine: watches chosen sources for a trigger signal and qualifies the companies behind it |
@@ -91,12 +92,13 @@ Close with one line: *"Come back here any time you are not sure which skill to r
 | cold-call-openers | Nine word-for-word openers by prep level, delivery rules, a two-week A/B test |
 | sales-call-insights | Mines recorded sales calls for the exact words buyers use, then turns them into outreach |
 | crm-overlap-check | Cleans a campaign list against the CRM before launch: live deals, active conversations, closed-lost |
-| campaign-send-checklist | One pre-send check for a campaign list: removes people first, polishes last |
-| email-and-linkedin-sequencer-lead-upload | Builds and loads outreach campaigns from a personalized lead list |
+| campaign-send-checklist | One pre-send check for a campaign list: removes people first, polishes last. Also always-on guardrails for automated pipelines |
+| email-and-linkedin-sequencer-lead-upload | Builds and loads outreach campaigns from a personalized lead list; migrates leads, LinkedIn campaigns and senders |
 | email-linkedin-orchestrator | Makes a separate email sequencer and LinkedIn tool run as one multichannel sequence, built with n8n |
 | email-deliverability-metrics-and-dashboard | Cold email deliverability: the practice, the numbers and a dashboard |
 | ai-responder | Drafts replies to cold email and LinkedIn responses, with a human approving every send |
 | campaign-reply-insights | Analyzes campaign replies to learn what works, and makes sure good replies get answered |
+| outbound-meetings-forecast | Forecasts meetings against a commitment from live email and LinkedIn numbers, with the gap and how to close it |
 | conference-outreach | Turns conferences and events into outbound: speaker lists, meetings at events you attend, webinars, event ROI |
 | hubspot-implementation-playbook | Audits, rebuilds and hands over a HubSpot portal in the order that avoids rework |
 | attio-implementation-playbook | Implements, audits and runs an Attio workspace end to end |
@@ -104,12 +106,13 @@ Close with one line: *"Come back here any time you are not sure which skill to r
 | lead-and-account-scoring | Scores and prioritises leads and accounts from your own CRM deal history |
 | crm-outreach-sync-and-manual-upload | Syncs email and LinkedIn outreach activity from sequencing tools into the CRM |
 | crm-agent-autopilot | Sets up an AI agent to run recurring CRM jobs on its own, safely, one module at a time |
-| n8n-gtme-playbooks | Builds and runs n8n lead-ops automations through Claude, from first setup to live |
+| n8n-gtme-playbooks | Builds and runs n8n lead-ops automations through Claude, from first setup to live; cross-channel reply stop, duplicate audit, opt-out sync |
 | gtm-automations | Picks and builds the highest-leverage GTM automations from a catalog of thirteen |
 | claude-code-outbound-pipeline | Runs a whole outbound campaign from Claude Code through APIs, from one brief |
 | gtm-analytics-dashboard | A health and analytics dashboard for the whole GTM workflow, from intent to deliverability |
 | lead-attribution-analysis | Rebuilds the multi-channel touch history to show which steps lead to a first meeting |
 | linkedin-post-generator | Writes, rewrites and diagnoses LinkedIn posts, and plans a content calendar |
+| client-case-study-builder | Turns client work into a publishable case study, with a fact-check table and a client-leak check |
 | linkedin-ads-program | Plans, launches and runs a B2B LinkedIn Ads program |
 | long-video-to-youtube-shorts | Turns long videos into 15 to 20 second vertical YouTube Shorts and publishes them |
 | meeting-to-training-doc | Turns a recorded walkthrough, demo or training call into an illustrated step-by-step document |
@@ -118,15 +121,15 @@ Close with one line: *"Come back here any time you are not sure which skill to r
 | agency-back-office | Runs the contracts and money admin of a small GTM, outbound or RevOps agency |
 
 **Menu to skills:**
-- A: icp-builder, tam-list-builder, outbound-targeting, icp-fit-filter, email-data-provider-waterfall, local-business-outbound.
+- A: icp-builder, tam-list-builder, outbound-targeting, icp-fit-filter, email-data-provider-waterfall, local-business-outbound, construction-project-outreach.
 - B: buying-signals-playbook, account-activity-surge, signal-to-crm-prospecting, reo-to-email-bison-and-heyreach, champion-change-campaign.
 - C: copywriting-messaging, proof-points-by-industry, cold-call-openers, sales-call-insights.
 - D: crm-overlap-check, campaign-send-checklist, email-and-linkedin-sequencer-lead-upload, email-linkedin-orchestrator, email-deliverability-metrics-and-dashboard, ai-responder.
 - E: conference-outreach.
 - F: hubspot-implementation-playbook, attio-implementation-playbook, crm-data-health, lead-and-account-scoring, crm-outreach-sync-and-manual-upload.
 - G: n8n-gtme-playbooks, gtm-automations, claude-code-outbound-pipeline, crm-agent-autopilot.
-- H: gtm-analytics-dashboard, lead-attribution-analysis, campaign-reply-insights.
-- I: linkedin-post-generator, linkedin-ads-program, long-video-to-youtube-shorts, meeting-to-training-doc.
+- H: gtm-analytics-dashboard, lead-attribution-analysis, campaign-reply-insights, outbound-meetings-forecast.
+- I: linkedin-post-generator, client-case-study-builder, linkedin-ads-program, long-video-to-youtube-shorts, meeting-to-training-doc.
 - J: gtm-strategy-plan, partner-and-creator-programs, agency-back-office.
 
 **Common paths:**

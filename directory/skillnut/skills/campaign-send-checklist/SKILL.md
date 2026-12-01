@@ -1,6 +1,6 @@
 ---
 name: campaign-send-checklist
-description: One pre-send check for a campaign list, in five modules run alone or together, removing people first and polishing last. Suppression screens the CRM (HubSpot, Attio, Pipedrive, others) and do-not-contact lists. Prior outreach drops anyone who replied or was touched in 100 days. ICP fit judges titles and companies. Clean fixes names and companies for mail merge. Identity matches name, email, LinkedIn and company and re-qualifies job movers. Read-only in the CRM and outreach tools; the one write, an optional HeyReach upload, asks first. Trigger when the user wants to check or de-conflict a list against the CRM, deals, customers or closed-lost; apply suppression, blocklists, bounce, exclusion or do-not-contact lists; dedupe against prior outreach, replies, opt-outs or send history; apply a cooldown; filter by title, seniority or company against an ICP; make name, company or merge fields email-ready; verify identity, LinkedIn URLs or job changers; or sanity-check a list before sending.
+description: "One pre-send check for a campaign list, in five modules run alone or together, removing people first and polishing last. Suppression screens the CRM (HubSpot, Attio, Pipedrive) and do-not-contact lists. Prior outreach drops anyone who replied or was touched in 100 days. ICP fit judges titles and companies. Clean fixes names and companies for mail merge. Identity matches name, email, LinkedIn and company and re-qualifies job movers. Read-only unless the user approves a write. A Pipeline mode puts the same checks as always-on gates in front of an automated flow (n8n, routine, script), audits live campaigns and handles a bad-send incident. Trigger when the user wants to check a list against the CRM, deals or customers; apply suppression, blocklists or do-not-contact lists; dedupe against prior outreach, replies or opt-outs; filter by title or company against an ICP; make merge fields email-ready; verify identity or job changers; sanity-check a list before sending; or add guardrails to automated outreach."
 ---
 
 # Campaign Send Checklist (Interactive Skill)
@@ -11,6 +11,7 @@ Your first reply is the Welcome (Stage 1), in full, and nothing else: no tool ca
 
 - **Fast start.** If the user's message already answers the setup asks (modules, file, channel, and the inputs those modules need), give a compressed welcome (attribution line, "What this does" in two sentences, one-line playback of what they gave you) and go straight into pre-flight in the same reply.
 - **Express run.** If they say "just run it" ("check this file", "run all of it"), give the compressed welcome and run every module their inputs support. No channel stated: assume email, say so in one line, offer to re-weight for LinkedIn.
+- **Pipeline mode.** If the user wants guardrails on an automated flow (n8n, a routine or a script that pushes leads into campaigns with nobody checking each one), an audit of live campaigns against their rules, or says a bad send already went out, give a compressed welcome, read `references/automated-pipeline-guardrails.md` and follow it instead of the five-module run. For a bad send, contain first.
 - **Lost mid-run.** If they ask what this does or what's next, answer from the Welcome and the current stage, then carry on.
 
 ## How this skill works
@@ -24,7 +25,7 @@ Always: plain, warm English a beginner can learn from, no API names unless they 
 The rules that make this skill safe:
 - **Remove first, polish last.** Fixed order: Suppression, Prior outreach, ICP fit, Clean, Identity. Never clean, verify or enrich a row a later check would remove.
 - **Each module behaves its own way; keep it clear to the user.** Suppression and Prior outreach remove on clear rules, into their own file with a reason, never in place. ICP fit proposes; it removes only what the owner approves. Clean only adds columns and never removes a row. Identity flags, fixes with approval, and removes only after review.
-- **Read-only in every CRM and outreach tool.** Nothing is created, updated, tagged or deleted anywhere. The only write is the optional HeyReach holding-list upload, and it always asks first.
+- **Read-only in every CRM and outreach tool.** Nothing is created, updated, tagged or deleted anywhere. The only write is the optional HeyReach holding-list upload, and it always asks first. Pipeline mode (the reference file) is the one exception: it can stop or pause leads in live campaigns and fix a broken field, each write only on the owner's go.
 - **Nothing is applied without approval, and the whole list is shown, never a sample.** A five-title sample once passed as a review and about a thousand people had to be pulled after upload.
 - **Pause at every owner-decision point** marked in the engine. Never cut or fix silently.
 - **Every check proves it ran:** rows looked at, rows hit. Two "no hits" results once came from checks that had crashed or read the wrong field, and blocked companies went out.
@@ -62,6 +63,8 @@ Deliver this welcome as your whole first message. Adapt the voice lightly, but k
 > | 4 | Clean | Will the first name, last name and company name read naturally in an email? |
 > | 5 | Identity | Is each row really the person it claims to be, still at that company, and reachable on which channel? |
 > | All | All five | The full pre-send pass, in order (recommended) |
+>
+> *Do leads reach your campaigns automatically (n8n, a routine, a script)? Say "guardrails" and I'll put these checks in front of every push, audit your live campaigns, or help clean up after a bad send.*
 >
 > **To start, reply with:**
 > 1. Your choice: 1, 2, 3, 4, 5, or All (any combination is fine, for example "1 and 3")
@@ -617,6 +620,8 @@ Goal: every value must read naturally mid-sentence in an email.
 6. **Never truncate to a fixed word count.** That is how "T. Rowe Price" became "T. Rowe". Instead, drop ONE trailing generic word (Group, Holdings, Worldwide, Enterprises, Industries, Solutions, Technologies, Ventures, Partners, International) and only when 3 or more words remain afterwards, and only when the remainder still names a company ("Drive Medical International" becomes "Drive Medical", never "Drive"). Distinctive brands may stand alone. Keep generic words where the name needs them (Group, Holdings when they are the name).
 7. **Un-jam blank or domain-derived company names.** Where the company cell is blank or equals the email domain core run together ("Kodiakhealth", "jpmchase"), rebuild the name: split on known suffix words (bank, health, group, labs, systems, foods, technologies, logistics, trucking, ...) and apply the user's known-domains list and overrides (jpmchase to JPMorgan Chase, morganstanley to Morgan Stanley). Flag every rebuilt name for confirmation.
 8. ASCII-fold accents for merge safety (same map as Fix A). This keeps the field rendering correctly in every email client.
+9. **Placeholder companies are blank, not names.** Treat these as no company at all: your team, your company, unknown, n/a, none, tbd, confidential, undisclosed, private, self-employed, freelance, independent, consultant, startup, student, open to work, and anything containing "stealth". Leave the cleaned cell blank and flag the row; never let copy fall back to "your team". A cleaned result that looks like a person ("Dan W.") is also blank.
+10. **Domain-style names lose the dot.** A dot in a company name can render as a link in an email. "Name.ai" becomes "Name AI"; ".com", ".io", ".co" and ".dev" endings are dropped; where dropping leaves nonsense, the dot becomes a space. Flag each for confirmation.
 
 #### Fix C: domain and job-change flag
 
@@ -811,6 +816,17 @@ The sending tools change the data on import: HeyReach overwrites names, companie
 - Greet with your own cleaned first-name variable, not the tool's built-in first-name field, because the tool's field now holds whatever LinkedIn said (on a real list a few percent of first names changed on import).
 - Campaign cards can show stale totals; the lead listings are authoritative. A HeyReach campaign total should equal its list count, so nobody outside the checked list is queued.
 - This habit belongs to the Email and LinkedIn Sequencer Lead Upload skill (its QC stage); this skill only reminds the user and offers to run the comparison.
+
+---
+
+### Pipeline mode (always-on guardrails for an automated flow)
+
+The five modules check one list before one send. When leads are pushed into campaigns by an automation every day, the same rules have to sit inside the flow. `references/automated-pipeline-guardrails.md` holds the full method; read it before the first step. In short:
+
+- **Design and install:** one shared gate function (pass, hold or drop, with one reason), used in every push path, tested on edge cases, dry-run on a real batch before pushes are switched on.
+- **Audit live campaigns:** the same gates plus copy checks, run over every lead in running and draft campaigns; fixes only on approval.
+- **Incident:** contain first, size the blast radius, find the root cause, fix the gate and add the case to the tests, re-add the right people correctly, log it.
+- **Fail closed:** a gate that cannot decide holds the lead. Stop or pause, never delete.
 
 ---
 

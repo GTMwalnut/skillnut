@@ -1,6 +1,6 @@
 # Skillnut: GTM and Marketing Skills
 
-42 free Agent Skills for go-to-market and marketing, built by GTM Walnut from real client work. Each one is a guided run: it asks a few questions, shows a plan, and does the work with you. Read-only by default; nothing is sent or written without your yes.
+45 free Agent Skills for go-to-market and marketing, built by GTM Walnut from real client work. Each one is a guided run: it asks a few questions, shows a plan, and does the work with you. Read-only by default; nothing is sent or written without your yes.
 
 Works in Claude Code, Claude.ai, Claude Desktop, Cursor, Codex and any agent that reads SKILL.md.
 
@@ -34,7 +34,7 @@ The core GTM skills, plus a guide that points you to the right one: ICP, cold ca
 | `gtm-analytics-dashboard` | Design and build a bird's-eye analytics and health dashboard for an entire AI-automated GTM workflow, from intent finding and enrichment to email deliverability: the architecture heartbeat (which sources, APIs, MCP connections and agents are working or broken, which inboxes and LinkedIn senders are connected and warming, whether reps get reply alerts), the funnel (lead volume by source daily, weekly, monthly; fit, dedup and CRM overlap; campaign and channel performance), and reply analytics (positive and negative by campaign, bounces, patterns by location and topic). |
 | `meeting-to-training-doc` | Turns a recorded walkthrough, demo, onboarding call, or training session into a linear, illustrated training document. |
 
-### GTM Engineering: Outbound Pipeline (19)
+### GTM Engineering: Outbound Pipeline (21)
 
 Everything from the market list to the booked meeting: targeting, buying signals, copy, campaign upload, deliverability and replies.
 
@@ -56,11 +56,13 @@ Everything from the market list to the booked meeting: targeting, buying signals
 | `email-and-linkedin-sequencer-lead-upload` | Builds and loads outreach campaigns from a personalized lead list. |
 | `email-linkedin-orchestrator` | Makes a separate email sequencer and LinkedIn tool behave like one multichannel sequence (the Lemlist idea, built with n8n), so a LinkedIn step in the email cadence happens on LinkedIn without a rep doing it by hand. |
 | `local-business-outbound` | Runs the end-to-end cold email play for local businesses found through Google listings (restaurants, shops, clinics, trades), whose owners B2B databases barely cover. |
+| `construction-project-outreach` | Turns construction project-bid database exports (ConstructConnect, Dodge, BuildCentral and similar) into cold email and LinkedIn outreach to the owners, developers, architects, construction managers and general contractors on upcoming projects. |
 | `email-deliverability-metrics-and-dashboard` | Cold-email deliverability, practice and measurement. |
 | `ai-responder` | Handle everything that happens after a cold email or LinkedIn message is sent, as a drafts-only AI responder with a human approving every send. |
 | `campaign-reply-insights` | Analyzes cold email and LinkedIn campaign replies to learn what is working, and makes sure good replies get answered. |
+| `outbound-meetings-forecast` | Forecasts how many meetings outbound will book against a commitment (for example 10 meetings a month for a client, or a team's quarterly target), from live numbers. |
 
-### GTM Engineering & RevOps (15)
+### GTM Engineering & RevOps (16)
 
 The systems behind the selling: CRM setup in HubSpot or Attio, scoring and attribution, n8n and agent automations, GTM strategy and growth programs.
 
@@ -71,7 +73,7 @@ The systems behind the selling: CRM setup in HubSpot or Attio, scoring and attri
 | `lead-and-account-scoring` | Score and prioritise leads and accounts from your own CRM deal history (HubSpot, Attio or any CRM with an API or export), in five modules. |
 | `lead-attribution-analysis` | Reconstructs the full multi-channel touch history for a set of target accounts to show what sequence of steps leads to a first appointment, and what happens to an account after a deal is lost. |
 | `crm-outreach-sync-and-manual-upload` | Syncs email and LinkedIn outreach activity from sequencing tools (Email Bison, HeyReach, Instantly, Smartlead, Expandi) into a CRM (HubSpot, Salesforce, Attio, GoHighLevel, Close, Pipedrive) by API: creates or reuses the contact, attaches it to the right company, fills only empty fields, and logs each touch (sends, replies, forwards, invites, acceptances, messages) as a dated activity with direction. |
-| `n8n-gtme-playbooks` | Builds and runs n8n lead-ops automations for outbound through Claude, from zero to live, even for first-time n8n users: n8n Cloud setup, the MCP link to Claude, credentials for every tool, and four playbooks. |
+| `n8n-gtme-playbooks` | Builds and runs n8n lead-ops automations for outbound through Claude, from zero to live: n8n Cloud setup, the MCP link to Claude, credentials for every tool, and four playbooks. |
 | `gtm-automations` | Pick and build the highest-leverage GTM automations from a catalog of thirteen: intent-based campaigns, human-in-the-loop outreach off website deanonymization, Slack approvals, social listening, local-business scraping, AI-agent orchestration, the LLM upgrade, AI note-taking, prompt-based list building, domain and inbox infrastructure, AI-native CRM workflows, flag-triggered phone and LinkedIn enrichment on the CRM via Clay, and CRM records pushed into HeyReach for LinkedIn connection requests, naming real tools for each (Clay, n8n, HeyReach, Instantly and many more). |
 | `claude-code-outbound-pipeline` | Run a whole outbound campaign from Claude Code through APIs, from one brief. |
 | `crm-agent-autopilot` | Sets up an AI agent to run recurring CRM jobs on its own, safely, one module at a time. |
@@ -80,6 +82,7 @@ The systems behind the selling: CRM setup in HubSpot or Attio, scoring and attri
 | `linkedin-ads-program` | Plan, launch and run a B2B LinkedIn Ads program end to end, in five modules. |
 | `partner-and-creator-programs` | Build and run a partner and affiliate program and a creator program for a B2B SaaS company, or the agency running its growth, in seven modules. |
 | `agency-back-office` | Run the contracts and the money admin of a small GTM, outbound or RevOps agency or consultancy, in eight modules. |
+| `client-case-study-builder` | Turns a finished or running client engagement into a publishable case study, built from evidence rather than memory. |
 | `long-video-to-youtube-shorts` | Turns long-form videos (YouTube, Tella, Loom, Riverside, Descript, Zoom, or a local file) into 15 to 20 second vertical YouTube Shorts and publishes them. |
 
 ## Support us
