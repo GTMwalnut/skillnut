@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.2.6
+
+- The listing now has a "People in your data" section: the plugin does not record or track anyone, it reads data from your own tools, and the people in that data are told (recording notice, cookie consent, opt-out on every message).
+- Seven skills now confirm this before they use recordings, visitor data or intent signals: sales-call-insights, meeting-to-training-doc, icp-builder, gtm-automations, lead-attribution-analysis, buying-signals-playbook, reo-to-email-bison-and-heyreach.
+
 ## 0.2.5
 
 - New skill: client-case-study-builder. Turns client work into a publishable case study, with a fact-check table and a client-leak check.

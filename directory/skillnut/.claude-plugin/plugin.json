@@ -1,8 +1,8 @@
 {
   "name": "gtm-engineering-skills",
   "displayName": "GTM Engineering Skills",
-  "version": "0.2.5",
-  "description": "39 free GTM and marketing skills by GTM Walnut: ICP and target lists, buying signals, cold email and LinkedIn outreach, CRM and RevOps, automation, dashboards, content and ads.",
+  "version": "0.2.6",
+  "description": "39 free GTM and marketing skills by GTM Walnut: ICP and target lists, buying signals, cold email and LinkedIn outreach, CRM and RevOps, automation, dashboards, content and ads. It reads data from your own tools only: people on recorded calls and tracked website visitors are told and have agreed first, and every message has an opt-out.",
   "author": {
     "name": "Prashant Mantri",
     "url": "https://gtmwalnut.com"

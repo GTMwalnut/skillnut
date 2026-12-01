@@ -1,6 +1,6 @@
 # GTM Engineering Skills
 
-39 free GTM and marketing skills by GTM Walnut: ICP and target lists, buying signals, cold email and LinkedIn outreach, CRM and RevOps, automation, dashboards, content and ads.
+39 free GTM and marketing skills by GTM Walnut: ICP and target lists, buying signals, cold email and LinkedIn outreach, CRM and RevOps, automation, dashboards, content and ads. It reads data from your own tools only: people on recorded calls and tracked website visitors are told and have agreed first, and every message has an opt-out.
 
 Each skill is a guided run, built from real client work: it asks a few questions, shows a plan, and does the work with you. Read-only by default; nothing is sent or written without your yes.
 
@@ -71,6 +71,17 @@ The systems behind the selling: CRM setup in HubSpot or Attio, scoring and attri
 ## More skills
 
 6 more skills run small scripts or use API keys you set up, so they ship only in the full set on GitHub: `account-activity-surge`, `signal-to-crm-prospecting`, `champion-change-campaign`, `construction-project-outreach`, `outbound-meetings-forecast`, `long-video-to-youtube-shorts`. Get them all at https://skills.gtmwalnut.com or https://github.com/gtmwalnut/skillnut.
+
+## People in your data
+
+Some skills work with information about people other than you: prospects, people on your sales calls, visitors to your website. The plugin does not record, track or watch anyone. It only reads data that your own tools already hold, and those people are told:
+
+- **Call and meeting recordings.** The skills read recordings and transcripts made by your own recording or note-taking tool, where participants were told the call was being recorded and agreed to it. Each skill asks you to confirm this before it reads a transcript.
+- **Website visitors.** Visitor identification comes from the script on your own website, and runs only for visitors who accepted your cookie banner. Visitors who decline are not tracked and are not in the data.
+- **Emails and messages.** Every outreach email and message carries an unsubscribe or opt-out option. Anyone who opts out is removed at once and kept on a do-not-contact list that the outreach skills check before any send.
+- **Buying signals.** Company and job-change signals come from public sources or from your own tools.
+
+You stay responsible for the notices on your own calls, website and messages. If a notice is missing, the skill stops and helps you add it first.
 
 ## What this plugin runs, sends or fetches
 

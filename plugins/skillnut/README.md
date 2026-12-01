@@ -81,6 +81,17 @@ The systems behind the selling: CRM setup in HubSpot or Attio, scoring and attri
 | `client-case-study-builder` | Turns a finished or running client engagement into a publishable case study, built from evidence rather than memory. |
 | `long-video-to-youtube-shorts` | Turns long-form videos (YouTube, Tella, Loom, Riverside, Descript, Zoom, or a local file) into 15 to 20 second vertical YouTube Shorts and publishes them. |
 
+## People in your data
+
+Some skills work with information about people other than you: prospects, people on your sales calls, visitors to your website. The plugin does not record, track or watch anyone. It only reads data that your own tools already hold, and those people are told:
+
+- **Call and meeting recordings.** The skills read recordings and transcripts made by your own recording or note-taking tool, where participants were told the call was being recorded and agreed to it. Each skill asks you to confirm this before it reads a transcript.
+- **Website visitors.** Visitor identification comes from the script on your own website, and runs only for visitors who accepted your cookie banner. Visitors who decline are not tracked and are not in the data.
+- **Emails and messages.** Every outreach email and message carries an unsubscribe or opt-out option. Anyone who opts out is removed at once and kept on a do-not-contact list that the outreach skills check before any send.
+- **Buying signals.** Company and job-change signals come from public sources or from your own tools.
+
+You stay responsible for the notices on your own calls, website and messages. If a notice is missing, the skill stops and helps you add it first.
+
 ## What this plugin runs, sends or fetches
 
 Skills are plain-text instructions. They run inside your own Claude session and use only the tools and connections you set up yourself (your CRM, email and LinkedIn tools, data providers, n8n). Anything that sends email, uploads leads or writes to a CRM shows you a plan first and waits for your yes. Nothing is sent to GTM Walnut.
