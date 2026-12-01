@@ -1,0 +1,31 @@
+{
+ "out": "public/shots",
+ "viewport": {
+  "width": 900,
+  "height": 1600
+ },
+ "scale": 3,
+ "dark": true,
+ "pages": [
+  {
+   "name": "repo_top",
+   "url": "https://github.com/acme-labs/playbooks",
+   "find": [
+    "^playbooks$"
+   ]
+  },
+  {
+   "name": "proof_page",
+   "url": "https://github.com/acme-labs/playbooks/blob/main/prospecting/meeting-booker/PLAYBOOK.md",
+   "find": [
+    "^meeting-booker$",
+    "^\\d+ lines \\("
+   ]
+  },
+  {
+   "name": "tree",
+   "url": "https://github.com/acme-labs/playbooks/tree/main/prospecting",
+   "fullPage": true
+  }
+ ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "voiceover-promo-shorts",
+  "private": true,
+  "scripts": {
+    "sfx": "node make_sfx.mjs",
+    "studio": "remotion studio src/index.jsx"
+  },
+  "dependencies": {
+    "remotion": "4.0.546",
+    "@remotion/cli": "4.0.546",
+    "@remotion/google-fonts": "4.0.546",
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  }
+}

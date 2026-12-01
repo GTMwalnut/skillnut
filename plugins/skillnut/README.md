@@ -1,6 +1,6 @@
 # Skillnut: GTM and Marketing Skills
 
-45 free GTM and marketing skills by GTM Walnut: ICP and target lists, buying signals, cold email and LinkedIn outreach, CRM and RevOps, automation, dashboards, content and ads.
+46 free GTM and marketing skills by GTM Walnut: ICP and target lists, buying signals, cold email and LinkedIn outreach, CRM and RevOps, automation, dashboards, content and ads.
 
 Each skill is a guided run, built from real client work: it asks a few questions, shows a plan, and does the work with you. Read-only by default; nothing is sent or written without your yes.
 
@@ -58,7 +58,7 @@ Everything from the market list to the booked meeting: targeting, buying signals
 | `campaign-reply-insights` | Analyzes cold email and LinkedIn campaign replies to learn what is working, and makes sure good replies get answered. |
 | `outbound-meetings-forecast` | Forecasts how many meetings outbound will book against a commitment (for example 10 meetings a month for a client, or a team's quarterly target), from live numbers. |
 
-### GTM Engineering & RevOps (16)
+### GTM Engineering & RevOps (17)
 
 The systems behind the selling: CRM setup in HubSpot or Attio, scoring and attribution, n8n and agent automations, GTM strategy and growth programs.
 
@@ -80,6 +80,7 @@ The systems behind the selling: CRM setup in HubSpot or Attio, scoring and attri
 | `agency-back-office` | Run the contracts and the money admin of a small GTM, outbound or RevOps agency or consultancy, in eight modules. |
 | `client-case-study-builder` | Turns a finished or running client engagement into a publishable case study, built from evidence rather than memory. |
 | `long-video-to-youtube-shorts` | Turns long-form videos (YouTube, Tella, Loom, Riverside, Descript, Zoom, or a local file) into 15 to 20 second vertical YouTube Shorts and publishes them. |
+| `voiceover-promo-shorts` | Makes animated, voiced promo YouTube Shorts from a link, with no camera and no footage. |
 
 ## People in your data
 
@@ -106,6 +107,12 @@ A few skills include small scripts. Each runs on your computer only when its ski
 | `long-video-to-youtube-shorts/scripts/build_short.py` | Build a 1080x1920 Short: titles on top, content in the middle (top 70% together), camera strip in the bottom 30%. | None (runs on your computer only) |
 | `long-video-to-youtube-shorts/scripts/transcript_words.py` | Read a YouTube auto-caption file (json3) and print word timings. | None (runs on your computer only) |
 | `long-video-to-youtube-shorts/scripts/verify_sync.py` | Verify a rendered Short against its spec: is each cut the right moment, and are the lips in sync? | None (runs on your computer only) |
+| `voiceover-promo-shorts/scripts/build_config.py` | Turn a hand-written spec plus its voiceover into a render-ready Remotion config. | None (runs on your computer only) |
+| `voiceover-promo-shorts/scripts/capture_pages.py` | Screenshot real web pages for the Short, and measure the boxes of elements to highlight. | github.com |
+| `voiceover-promo-shorts/scripts/contact_sheet.py` | A strip of frames from a Short, to check every beat at a glance before anyone else sees it. | None (runs on your computer only) |
+| `voiceover-promo-shorts/scripts/finalize.py` | Make a rendered Short upload-ready, then prove its voice and loudness are right. | None (runs on your computer only) |
+| `voiceover-promo-shorts/scripts/voiceover.py` | Generate a voiceover with ElevenLabs, plus per-character timings for syncing the picture. | None (runs on your computer only) |
+| `voiceover-promo-shorts/scripts/whisper_check.py` | Transcribe voiceovers or finished Shorts locally, to catch words the voice got wrong. | None (runs on your computer only) |
 
 Depending on the skill, and only with accounts and keys you connect yourself, skills may read from or send to these services: Apify, Apollo, Attio, Avoma, Beehiiv, Calendly, Chorus, Clay, Clearbit, Common Room, Crunchbase, Deepline, Descript, Email Bison, Exa, Expandi, Fathom, Findymail, Firecrawl, Fireflies, Gmail, GoHighLevel, Gong, Google Maps, Google Sheets, Grain, HeyReach, HubSpot, Icypeas, Instantly, Kwanzoo, Lemlist, Loom, Microsoft 365, MillionVerifier, n8n, NeverBounce, Notion, Otter, Outlook, Oxygen, Pipedrive, Prospeo, RB2B, Reo.dev, Riverside, Salesforce, Slack, Smartlead, Supabase, Tella, Unify, Warmly, YouTube, ZeroBounce, Zoom, ZoomInfo.
 

@@ -115,6 +115,7 @@ Close with one line: *"Come back here any time you are not sure which skill to r
 | client-case-study-builder | Turns client work into a publishable case study, with a fact-check table and a client-leak check |
 | linkedin-ads-program | Plans, launches and runs a B2B LinkedIn Ads program |
 | long-video-to-youtube-shorts | Turns long videos into 15 to 20 second vertical YouTube Shorts and publishes them |
+| voiceover-promo-shorts | Makes animated, voiced promo Shorts from a link (repo, product page or docs), with no camera or footage |
 | meeting-to-training-doc | Turns a recorded walkthrough, demo or training call into an illustrated step-by-step document |
 | gtm-strategy-plan | Writes an AI-led GTM strategy plan: a diagnosis, the one constraint and numbered decisions |
 | partner-and-creator-programs | Builds and runs partner, affiliate and creator programs for a B2B SaaS company |
@@ -129,7 +130,7 @@ Close with one line: *"Come back here any time you are not sure which skill to r
 - F: hubspot-implementation-playbook, attio-implementation-playbook, crm-data-health, lead-and-account-scoring, crm-outreach-sync-and-manual-upload.
 - G: n8n-gtme-playbooks, gtm-automations, claude-code-outbound-pipeline, crm-agent-autopilot.
 - H: gtm-analytics-dashboard, lead-attribution-analysis, campaign-reply-insights, outbound-meetings-forecast.
-- I: linkedin-post-generator, client-case-study-builder, linkedin-ads-program, long-video-to-youtube-shorts, meeting-to-training-doc.
+- I: linkedin-post-generator, client-case-study-builder, linkedin-ads-program, long-video-to-youtube-shorts, voiceover-promo-shorts, meeting-to-training-doc.
 - J: gtm-strategy-plan, partner-and-creator-programs, agency-back-office.
 
 **Common paths:**

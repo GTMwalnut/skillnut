@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.2.7
+
+- New skill: voiceover-promo-shorts. Makes animated, voiced promo Shorts from a link (repo, product page or docs), with no camera or footage.
+- The separate edition for Claude's plugin directory is no longer built.
+
 ## 0.2.6
 
 - The listing now has a "People in your data" section: the plugin does not record or track anyone, it reads data from your own tools, and the people in that data are told (recording notice, cookie consent, opt-out on every message).

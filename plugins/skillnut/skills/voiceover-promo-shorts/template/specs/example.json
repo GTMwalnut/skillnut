@@ -1,0 +1,181 @@
+{
+ "_script": "Eleven of our prospecting playbooks are free on GitHub. Build your account list, find the right people, check every email, write the first line, and book the meeting. We ran them for a client last quarter and booked forty meetings in a month.",
+ "_notes": "Dummy example (Acme Labs is invented). Keys starting with _ are ignored by build_config.py. Paths are relative to the project folder; image paths to public/.",
+ "id": "prospecting",
+ "voice": {
+  "mp3": "vo/prospecting.mp3",
+  "alignment": "vo/prospecting.alignment.json"
+ },
+ "tempo": 1.08,
+ "brand": {
+  "colors": {
+   "primary": "#714CB6",
+   "accent": "#D4C7FF"
+  }
+ },
+ "kicker": {
+  "pill": "FREE",
+  "text": "playbooks we use at Acme Labs"
+ },
+ "preHook": null,
+ "preHookEndCue": null,
+ "hook": "*11* prospecting playbooks",
+ "hookSub": "Free on GitHub",
+ "hookSubCue": "free",
+ "intro": {
+  "url": "github.com/acme-labs/playbooks",
+  "src": "shots/repo_top.png",
+  "cssW": 900,
+  "from": {
+   "x": 0,
+   "y": 60,
+   "w": 760
+  },
+  "to": {
+   "x": 0,
+   "y": 150,
+   "w": 560
+  },
+  "highlight": {
+   "x": 14,
+   "y": 172,
+   "w": 150,
+   "h": 30
+  }
+ },
+ "badge": "11 PROSPECTING PLAYBOOKS",
+ "n": 11,
+ "unit": "playbooks",
+ "counter": true,
+ "listAfterCue": "playbooks",
+ "steps": [
+  {
+   "cue": "build",
+   "title": "Build your account list",
+   "label": "Accounts",
+   "chips": [
+    [
+     "account-list-builder",
+     "account"
+    ],
+    [
+     "lookalike-accounts",
+     "list"
+    ]
+   ]
+  },
+  {
+   "cue": "find",
+   "title": "Find the right people",
+   "label": "People",
+   "chips": [
+    [
+     "people-finder",
+     "right"
+    ],
+    [
+     "title-mapper",
+     "people"
+    ]
+   ]
+  },
+  {
+   "cue": "check",
+   "title": "Check every email",
+   "label": "Emails",
+   "chips": [
+    [
+     "email-verification",
+     "check"
+    ],
+    [
+     "catch-all-tester",
+     "email"
+    ]
+   ]
+  },
+  {
+   "cue": "write",
+   "title": "Write the first line",
+   "label": "First lines",
+   "chips": [
+    [
+     "first-line-writer",
+     "first"
+    ],
+    [
+     "personalization-research",
+     "line"
+    ]
+   ]
+  },
+  {
+   "cue": "book",
+   "title": "Book the meeting",
+   "label": "Meetings",
+   "chips": [
+    [
+     "meeting-booker",
+     "book"
+    ],
+    [
+     "reply-handler",
+     "meeting"
+    ],
+    [
+     "no-show-recovery",
+     "meeting"
+    ]
+   ]
+  }
+ ],
+ "contrast": null,
+ "proof": {
+  "cue": "we",
+  "title": "Run for a real client",
+  "url": "github.com/acme-labs/playbooks/…/PLAYBOOK.md",
+  "src": "shots/proof_page.png",
+  "cssW": 900,
+  "highlights": [
+   {
+    "box": {
+     "x": 453,
+     "y": 169,
+     "w": 160,
+     "h": 21
+    },
+    "color": "accent"
+   },
+   {
+    "box": {
+     "x": 235,
+     "y": 314,
+     "w": 185,
+     "h": 14
+    },
+    "color": "yellow"
+   }
+  ],
+  "label": "612 lines in one playbook"
+ },
+ "overlay": {
+  "type": "count",
+  "cue": "booked",
+  "landCue": "meetings",
+  "tagCue": "month",
+  "pre": "",
+  "prefix": "",
+  "value": 40,
+  "suffix": "",
+  "post": "meetings in a month"
+ },
+ "end": {
+  "cue": null,
+  "title": "Get them on GitHub",
+  "url": "github.com/acme-labs/playbooks",
+  "command": null,
+  "tagline": "*11* for prospecting · *24* free in total",
+  "site": "acme-labs.dev",
+  "bg": "shots/tree.png"
+ }
+}
