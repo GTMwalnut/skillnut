@@ -401,14 +401,14 @@ footer .made svg { height: 22px; width: auto; }   /* GTM Walnut wordmark keeps i
   <form class="gate-form" novalidate>
     <button class="gate-x" type="button" aria-label="Close">&times;</button>
     <h2 id="gate-title">Get all 45 skills</h2>
-    <p class="gate-sub">Enter your email and the download starts straight away.</p>
+    <p class="gate-sub">Enter your work email and the download starts straight away.</p>
     <label class="gate-hp" aria-hidden="true">Website <input type="text" name="website" tabindex="-1" autocomplete="off"></label>
     <div class="gate-row">
-      <input type="email" name="email" required autocomplete="email" inputmode="email" placeholder="you@company.com" aria-label="Your email">
+      <input type="email" name="email" required autocomplete="email" inputmode="email" placeholder="you@company.com" aria-label="Your work email">
       <button class="pill pill-ember pill-sm" type="submit"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v12M6 11l6 6 6-6M5 20h14"/></svg>Download</button>
     </div>
-    <p class="gate-err" role="alert" hidden>Please enter a valid email.</p>
-    <p class="gate-note">We'll email you when the skills are updated, plus the odd GTM tip. Opt out anytime. <a href="https://gtmwalnut.com/privacy-policy">Privacy policy</a></p>
+    <p class="gate-err" role="alert" hidden></p>
+    <p class="gate-note">We'll add you to our newsletter. Unsubscribe anytime. <a href="https://gtmwalnut.com/privacy-policy">Privacy policy</a></p>
   </form>
   <div class="gate-done" hidden>
     <h2>Your download has started</h2>
@@ -430,15 +430,24 @@ footer .made svg { height: 22px; width: auto; }   /* GTM Walnut wordmark keeps i
       });
     });
   });
-  // download email gate: asks once for an email, then downloads straight away. The email goes to GTM Walnut's
-  // n8n workflow "Skillnut ZIP download → Attio". The file stays public; this never blocks the download.
+  // download gate: asks once for a work email (same personal-domain rule as the Contact Us form on gtmwalnut.com),
+  // then downloads straight away. The email goes to GTM Walnut's n8n workflow "Skillnut ZIP download → Attio (work
+  // email only)". The file itself stays public, and npx and GitHub stay open.
   (function () {
     var dlg = document.getElementById("gate"); if (!dlg || typeof dlg.showModal !== "function") return;
     var HOOK = "https://gtmwalnut.app.n8n.cloud/webhook/skillnut-download", KEY = "skillnut_dl_email";
+    var PERSONAL = ["gmail.com", "googlemail.com", "hotmail.com", "icloud.com", "yahoo.com", "yahoo.co.in", "yahoo.co.uk", "ymail.com",
+      "zoho.com", "zohomail.com", "aol.com", "aol.co.uk", "outlook.com", "outlook.in", "live.com", "msn.com", "me.com", "mac.com",
+      "comcast.net", "verizon.net", "att.net", "charter.net", "cox.net", "inbox.com", "mail.com", "gmx.com", "gmx.net",
+      "protonmail.com", "proton.me", "pm.me", "tutanota.com", "yandex.com", "btinternet.com", "talktalk.net", "ntlworld.com",
+      "btopenworld.com", "rediffmail.com", "hey.com", "fastmail.com", "qq.com", "163.com", "mailinator.com", "guerrillamail.com",
+      "10minutemail.com", "tempmail.com", "temp-mail.org", "yopmail.com", "trashmail.com", "sharklasers.com", "getnada.com",
+      "dispostable.com", "maildrop.cc", "throwawaymail.com", "fakeinbox.com", "emailondeck.com", "tempmail.dev", "mohmal.com"];
     var form = dlg.querySelector("form"), done = dlg.querySelector(".gate-done"), err = dlg.querySelector(".gate-err");
     var href = "";
     var given = function () { try { return !!localStorage.getItem(KEY); } catch (e) { return false; } };
     var start = function (url) { var a = document.createElement("a"); a.href = url; a.setAttribute("download", ""); document.body.appendChild(a); a.click(); a.remove(); };
+    var fail = function (msg) { err.textContent = msg; err.hidden = false; form.elements.email.focus(); };
     document.querySelectorAll("a[data-gate]").forEach(function (a) {
       a.addEventListener("click", function (ev) {
         if (given()) return;
@@ -449,8 +458,9 @@ footer .made svg { height: 22px; width: auto; }   /* GTM Walnut wordmark keeps i
     });
     form.addEventListener("submit", function (ev) {
       ev.preventDefault();
-      var email = String(form.elements.email.value || "").trim();
-      if (!/^[^\s@]+@[^\s@]+\.[A-Za-z]{2,}$/.test(email)) { err.hidden = false; form.elements.email.focus(); return; }
+      var email = String(form.elements.email.value || "").trim().toLowerCase();
+      if (!/^[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}$/.test(email)) return fail("Please enter a valid email.");
+      if (PERSONAL.indexOf(email.split("@").pop()) !== -1) return fail("Please use your work email (not Gmail, Yahoo, etc.). No work email? Install free from GitHub with the command on this page.");
       var body = new URLSearchParams({ email: email, page: location.href, website: form.elements.website.value || "" });
       try { fetch(HOOK, { method: "POST", mode: "no-cors", keepalive: true, body: body }).catch(function () {}); } catch (e) {}
       try { localStorage.setItem(KEY, "1"); } catch (e) {}
