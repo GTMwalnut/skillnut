@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.8
+
+- email-and-linkedin-sequencer-lead-upload: corrected the HeyReach path for updating a lead's custom fields (the short path returns 404), added the list variant, how updates and deletes behave, and where to find HeyReach's full endpoint list.
+
 ## 0.2.7
 
 - New skill: voiceover-promo-shorts. Makes animated, voiced promo Shorts from a link (repo, product page or docs), with no camera or footage.

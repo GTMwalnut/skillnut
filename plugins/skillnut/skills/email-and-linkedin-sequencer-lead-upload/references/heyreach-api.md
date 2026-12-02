@@ -37,7 +37,10 @@ Everything is `POST` unless marked. GET endpoints take query strings (`?campaign
 |---|---|
 | `POST /lead/GetLead {"profileUrl"}` | One stored lead (profile fields, emailEnrichments). The field is `profileUrl`; `linkedInUrl` is rejected. Returns `companyName`, `companyUrl`, `position`, and `experiences` as a JSON **string** of roles (`companyName`, `companyUrl`, `title`, `start`, `end`; a current role has no `end`), sometimes the string `"0"`. After a list add, enrichment usually lands in about 20 seconds; some profiles never enrich from a list alone. Used by the email-linkedin-orchestrator job-change check. |
 | `POST /lead/AddTags`, `/lead/ReplaceTags`, `/lead/GetTags` | Tagging; useful for marking test leads. |
-| `PATCH /campaign/UpdateLeadCustomFields {"leadMemberIdOrUrl","customFields":{"name":"value",...}}` | Patch variables on a campaign lead in place (object form here, not the array form used on upload). |
+| `PATCH /campaign/UpdateLeadCustomFields/campaigns/{campaignId}/leads/custom-fields {"leadMemberIdOrUrl","customFields":{"name":"value",...}}` | Patch variables on a campaign lead in place (object form here, not the array form used on upload). **The campaign id goes in the path.** The bare `/campaign/UpdateLeadCustomFields` returns an empty 404 to every method (verified Dec 2026). `leadMemberIdOrUrl`: the `linkedin_id` from GetLeadsFromList (most reliable) or the profile URL. Upsert: only the fields sent change, and an empty or null value **deletes** that field. Returns 200 with the lead's final `customFields`, which serves as the read-back. Works on Pending leads. It cannot change built-in fields (`firstName`, `companyName`); HeyReach overwrites those from LinkedIn anyway. |
+| `PATCH /list/UpdateLeadCustomFields/lists/{listId}/leads/custom-fields` | Same body and behaviour, for a lead in a list. |
+
+The complete, current endpoint list (with bodies) is HeyReach's Postman collection. The documenter page renders only in a browser; the JSON loads directly from `https://documenter.gw.postman.com/api/collections/23808049/2sA2xb5F75?segregateAuth=true&versionTag=latest`. Check it there when a call here returns 404.
 
 ## Campaigns
 
