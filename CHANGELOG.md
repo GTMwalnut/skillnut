@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.9
+
+- long-video-to-youtube-shorts: a new script cleans titles, descriptions and tags before upload. It removes hidden watermark characters and stops the upload if any text is addressed to AI agents.
+
 ## 0.2.8
 
 - email-and-linkedin-sequencer-lead-upload: corrected the HeyReach path for updating a lead's custom fields (the short path returns 404), added the list variant, how updates and deletes behave, and where to find HeyReach's full endpoint list.

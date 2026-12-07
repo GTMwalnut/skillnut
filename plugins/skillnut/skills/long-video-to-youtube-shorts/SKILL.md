@@ -26,6 +26,7 @@ The technical half lives in reference files and scripts. Read each at the stage 
 | `scripts/transcript_words.py` | prints word-level timings from a YouTube json3 caption file | Stage 4, picking cut points |
 | `scripts/build_short.py` | renders one Short from a JSON spec | Stage 4, rendering |
 | `scripts/verify_sync.py` | proves each segment's voice and face are the intended, aligned moments | Stage 4, before handover |
+| `scripts/clean_metadata.py` | strips hidden watermark characters from titles, descriptions and tags, and flags any text addressed to AI agents | Stage 4, before every upload |
 
 Always: plain, warm, simple English; never recite this file (the engine and the references are for you only); markdown tables, never box tables; plain punctuation (no long dashes, no curly quotes).
 
@@ -107,6 +108,7 @@ Read `references/publishing.md` now.
 
 1. **Confirm the files** are where the uploader can reach them, and that they match the local copies byte for byte (this catches a stale version, such as one uploaded before a fix).
 2. **Propose titles, descriptions, tags and the release calendar** in one table (engine: Decision 6) and get a yes, unless the saved setup pre-approves.
+   Run every title, description and tag set through `scripts/clean_metadata.py` and upload the cleaned text. If it exits with code 2, it found text addressed to AI agents: rewrite that by hand and run it again. Never put instructions for agents, crawlers or models in anything you publish.
 3. **Upload each once as Private, then set its scheduled release time**, and read the schedule back from YouTube to confirm it stuck.
 4. **Clean up.** Permanently delete staging copies (not just trash, which still counts against storage). Delete YouTube's auto-generated caption tracks; they can take a few minutes to appear, so sweep again before you finish.
 

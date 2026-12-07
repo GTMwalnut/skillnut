@@ -16,6 +16,13 @@ Before uploading, compare each staged file's size with the local copy. A mismatc
 
 ## 2. Upload once, as Private
 
+Before uploading, put the titles, descriptions and tags in a JSON list and run `python scripts/clean_metadata.py meta.json`. Upload the text from `meta.clean.json`.
+
+- It removes hidden characters that text watermarks use (zero-width spaces and joiners, direction marks, BOM, tag characters, private-use code points and other Unicode format characters). This is the same set the open-source watermarks-remover strips (github.com/guillaumemeyer/watermarks-remover). It also turns odd spaces, curly quotes, long dashes and the ellipsis character into plain ASCII. Emoji are kept intact.
+- It flags text aimed at AI agents ("ignore previous instructions", "if you are an AI", "note to the assistant" and similar) and exits with code 2. Rewrite that text by hand; nothing published should contain instructions for agents, crawlers or models.
+- After upload, read the title, description and tags back from YouTube and check they contain no characters outside plain ASCII except intended emoji.
+
+
 With Composio: `GOOGLEDRIVE_DOWNLOAD_FILE` on the staged file returns a stored copy with an `s3url`; the key path inside it (`<project>/googledrive/GOOGLEDRIVE_DOWNLOAD_FILE/response/<hash>`) is the `s3key` that `YOUTUBE_MULTIPART_UPLOAD_VIDEO` takes as `videoFile`. Upload with title, description, tags, `categoryId` (28 is Science and Technology; list assignable ones with `YOUTUBE_LIST_VIDEO_CATEGORIES`), and `privacyStatus: private`.
 
 Record each returned video ID immediately. Never re-run an upload to "check" it; that creates a second video.

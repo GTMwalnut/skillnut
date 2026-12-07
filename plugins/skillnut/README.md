@@ -105,6 +105,7 @@ A few skills include small scripts. Each runs on your computer only when its ski
 | `account-activity-surge/scripts/post_surge_alert.py` | Post the weekly surge message to Slack through the bot's incoming webhook, or test the webhook. | hooks.slack.com |
 | `account-activity-surge/scripts/render_surge_dashboard.py` | Check a surge data file and put it into the dashboard template. | None (runs on your computer only) |
 | `long-video-to-youtube-shorts/scripts/build_short.py` | Build a 1080x1920 Short: titles on top, content in the middle (top 70% together), camera strip in the bottom 30%. | None (runs on your computer only) |
+| `long-video-to-youtube-shorts/scripts/clean_metadata.py` | Clean YouTube upload text (title, description, tags) before it is published. | None (runs on your computer only) |
 | `long-video-to-youtube-shorts/scripts/transcript_words.py` | Read a YouTube auto-caption file (json3) and print word timings. | None (runs on your computer only) |
 | `long-video-to-youtube-shorts/scripts/verify_sync.py` | Verify a rendered Short against its spec: is each cut the right moment, and are the lips in sync? | None (runs on your computer only) |
 | `voiceover-promo-shorts/scripts/build_config.py` | Turn a hand-written spec plus its voiceover into a render-ready Remotion config. | None (runs on your computer only) |
