@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.10
+
+- buying-signals-playbook and gtm-automations: social and keyword listening now uses Apify (or Clay), replacing a listening tool that has shut down.
+
 ## 0.2.9
 
 - long-video-to-youtube-shorts: a new script cleans titles, descriptions and tags before upload. It removes hidden watermark characters and stops the upload if any text is addressed to AI agents.

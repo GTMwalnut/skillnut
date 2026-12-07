@@ -131,7 +131,7 @@ Rank candidates by **leverage over effort**. Leverage = how much repeated manual
 - Guardrail: log every AE action back to the record, or you lose the audit trail that makes the approval worth anything.
 
 **4. No-code social listening.** Identify customer and prospect sentiment on social, and monitor relevant keywords, post mentions, and engagement.
-- Tools: **Trigify** (Trigify.io), **Apify** (scraping), **Clay** (enrichment and routing).
+- Tools: **Apify** (scrapers for keywords, mentions and post engagement on LinkedIn and Reddit), **Clay** (enrichment and routing).
 - Build: watch keywords, mentions, and post engagement, enrich the people engaging, route the interesting ones into a play.
 - Guardrail: engagement is a soft signal; pair it with a fit filter before anyone reaches out, or you chase noise.
 

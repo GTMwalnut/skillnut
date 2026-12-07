@@ -256,7 +256,7 @@ Target lists to point it at: the user's serviceable market list, competitor-disp
 
 **Fires when:** someone likes, comments on or reshares a target LinkedIn post: the founder's, a competitor's, or an influencer's in the space.
 
-**Data comes from:** a post-engagement scraper (Clay, Triggify, Apify or similar) given the post URLs. Pull engagement type with every row.
+**Data comes from:** a post-engagement scraper (Clay, Apify or similar) given the post URLs. Pull engagement type with every row.
 
 **Qualify and tier (expect a steep funnel; illustrative: 2,000 reactions, 1,300 unique people, about 250 send-ready):**
 1. Dedupe to unique profiles BEFORE any paid enrichment. Quote the cost and get a yes for the run.

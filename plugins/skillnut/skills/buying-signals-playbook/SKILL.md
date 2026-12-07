@@ -1,6 +1,6 @@
 ---
 name: buying-signals-playbook
-description: "Work out the events that mean an account is ready to buy, then run them. Design mode walks the buying-signal menu (company events, funding and M&A, hiring, product and pricing changes, repo activity, social mentions, website visitors, negative news), recommends which fit, verifies against real companies when unsure, maps each signal to its tool (Clay, Deepline, Exa.ai, Parallel Web Systems, Apify, Triggify, RB2B, Kwanzoo) and builds a stacking rule. Run a signal mode turns one signal into a tiered, suppressed list with cited openers: news and filings, expansion and new offices, job posts, new hires, public records, milestones, RFPs, dormant pipeline, competitor displacement, event attendees, lookalikes, post engagers, founder network, website visitors; scored by an account model (gates, fit, decaying triggers, bands A-D). Trigger for buying or intent signals, trigger events, signal-based outbound, account scoring, lease or expansion plays, closed-lost reactivation, RFPs, or 'who is ready to buy'."
+description: "Work out the events that mean an account is ready to buy, then run them. Design mode walks the buying-signal menu (company events, funding and M&A, hiring, product and pricing changes, repo activity, social mentions, website visitors, negative news), recommends which fit, verifies against real companies when unsure, maps each signal to its tool (Clay, Deepline, Exa.ai, Parallel Web Systems, Apify, RB2B, Kwanzoo) and builds a stacking rule. Run a signal mode turns one signal into a tiered, suppressed list with cited openers: news and filings, expansion and new offices, job posts, new hires, public records, milestones, RFPs, dormant pipeline, competitor displacement, event attendees, lookalikes, post engagers, founder network, website visitors; scored by an account model (gates, fit, decaying triggers, bands A-D). Trigger for buying or intent signals, trigger events, signal-based outbound, account scoring, lease or expansion plays, closed-lost reactivation, RFPs, or 'who is ready to buy'."
 ---
 
 # Buying Signals Playbook (Interactive Skill)
@@ -68,8 +68,7 @@ Deliver this welcome as your whole first message. Adapt the voice lightly, but k
 > - **Claude, Claude Code, or Codex**: the AI agent that runs your signal watching
 > - **Exa.ai** and **Parallel Web Systems**: deep web research across your whole account list
 > - **Clay** and **Deepline**: company research, enrichment, and new-hire tracking, plus the table your team works from
-> - **Apify**: scrapes job boards for postings with your keywords
-> - **Triggify**: keyword listening on LinkedIn and Reddit
+> - **Apify**: scrapes job boards for postings with your keywords, and LinkedIn and Reddit for posts that mention them
 > - **RB2B** or **Kwanzoo**: tells you which companies are visiting your website
 > - **Your CRM** (HubSpot or similar), **your sequencers** (for example Email Bison, HeyReach, Salesloft) and **Slack**: for D, read-only checks so nobody you're already talking to gets a cold message, and alerts to the right owner
 >
@@ -100,7 +99,7 @@ Ask conversationally, a few at a time, explaining why each question matters. "I 
 4. **Who do you sell to, technically:** do your buyers have engineering teams? (This decides whether the technical-activity signals apply.)
 5. **Your own website:** do you get meaningful traffic today? (This decides whether visitor-identification signals are worth the money.)
 6. **Rhythm check:** is your market event-driven (things spike after a trigger) or continuous (the pain grows steadily with volume)? If they don't know, derive it from their answers.
-7. **Stack check:** which of the toolkit do they already have: Claude (or Claude Code or Codex), Exa.ai, Parallel Web Systems, Clay, Deepline, Apify, Triggify, RB2B, Kwanzoo? Whatever they're missing gets a noted alternative.
+7. **Stack check:** which of the toolkit do they already have: Claude (or Claude Code or Codex), Exa.ai, Parallel Web Systems, Clay, Deepline, Apify, RB2B, Kwanzoo? Whatever they're missing gets a noted alternative.
 
 **For D (Run a signal), skip the questions above that the chosen signal doesn't need, and ask these instead, a few at a time:**
 
@@ -187,7 +186,7 @@ For each chosen signal, name the source, the tool, and the method. The default m
 | Product updates on their website | The agent (Claude, Claude Code, or Codex) with Exa.ai or Parallel Web Systems | Re-check tracked pages on a schedule and report what changed |
 | Pricing changes on their website | The agent, same method | Page re-check and compare |
 | Repo and community activity (GitHub, Stack Overflow) | The agent with Exa.ai | Watch the org's public repos and community threads |
-| Social mentions and problem talk (LinkedIn, Reddit, YouTube) | Clay or Triggify | Keyword listening on the chosen networks |
+| Social mentions and problem talk (LinkedIn, Reddit, YouTube) | Clay or Apify | Keyword listening on the chosen networks |
 | Website visitors and time on site | RB2B or Kwanzoo | Visitor identification on the user's own site |
 | Page interactions and asset downloads | The user's site analytics plus RB2B or Kwanzoo | First-party intent capture on key pages |
 | Negative news (layoffs, closures, key departures) | Deep research via the agent, or plain web search | News check over the account list, reported as context |
@@ -274,7 +273,7 @@ Fictional seller: **Ledgerline**, payroll software for restaurants.
 | Job post for "payroll coordinator" mentioning spreadsheets | They are staffing the pain manually, in their own words | Apify job-board scrape | Primary |
 | Opens a second or third location | Multi-site payroll is where spreadsheets break | Deepline research run + local news | Primary |
 | Series A or new investor | Budget unlocked, professionalization pressure | Exa.ai news watch | Secondary |
-| Restaurant groups discussing payroll pain on Reddit | The problem is being talked about in the open | Triggify keyword listening | Secondary |
+| Restaurant groups discussing payroll pain on Reddit | The problem is being talked about in the open | Apify keyword listening | Secondary |
 
 Stacked combo: new Controller **and** a second location inside six months = Tier 1, call this week.
 
