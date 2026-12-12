@@ -112,6 +112,7 @@ Close with one line: *"Come back here any time you are not sure which skill to r
 | gtm-analytics-dashboard | A health and analytics dashboard for the whole GTM workflow, from intent to deliverability |
 | lead-attribution-analysis | Rebuilds the multi-channel touch history to show which steps lead to a first meeting |
 | linkedin-post-generator | Writes, rewrites and diagnoses LinkedIn posts, and plans a content calendar |
+| ai-seo-blog-engine | Sets up and runs an AI SEO blog: plans keywords, writes posts from your own material, checks and humanizes them, and publishes only what you approve |
 | client-case-study-builder | Turns client work into a publishable case study, with a fact-check table and a client-leak check |
 | linkedin-ads-program | Plans, launches and runs a B2B LinkedIn Ads program |
 | long-video-to-youtube-shorts | Turns long videos into 15 to 20 second vertical YouTube Shorts and publishes them |
@@ -130,7 +131,7 @@ Close with one line: *"Come back here any time you are not sure which skill to r
 - F: hubspot-implementation-playbook, attio-implementation-playbook, crm-data-health, lead-and-account-scoring, crm-outreach-sync-and-manual-upload.
 - G: n8n-gtme-playbooks, gtm-automations, claude-code-outbound-pipeline, crm-agent-autopilot.
 - H: gtm-analytics-dashboard, lead-attribution-analysis, campaign-reply-insights, outbound-meetings-forecast.
-- I: linkedin-post-generator, client-case-study-builder, linkedin-ads-program, long-video-to-youtube-shorts, voiceover-promo-shorts, meeting-to-training-doc.
+- I: linkedin-post-generator, ai-seo-blog-engine, client-case-study-builder, linkedin-ads-program, long-video-to-youtube-shorts, voiceover-promo-shorts, meeting-to-training-doc.
 - J: gtm-strategy-plan, partner-and-creator-programs, agency-back-office.
 
 **Common paths:**

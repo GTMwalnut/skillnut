@@ -1,0 +1,9 @@
+{
+  "company_name": "Example Co",
+  "site_url": "https://www.example.com",
+  "staging_url": "https://staging.example.com",
+  "post_path": "/post/",
+  "banned_terms": ["competitor we never mention"],
+  "never_name": ["client that must stay anonymous"],
+  "own_price_patterns": ["\\$1,000\\s*(to|-)\\s*\\$?3,000"]
+}

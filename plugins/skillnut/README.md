@@ -15,7 +15,7 @@ Not sure where to start? Ask "Which Skillnut skill should I use?" and the guide 
 
 ## The skills
 
-### Core GTM skills (8)
+### Core GTM skills (9)
 
 The core GTM skills, plus a guide that points you to the right one: ICP, cold call openers, events, CRM data, a GTM dashboard, training docs and LinkedIn posts.
 
@@ -25,6 +25,7 @@ The core GTM skills, plus a guide that points you to the right one: ICP, cold ca
 | `icp-builder` | Build the user's Ideal Customer Profile from a deep context layer, not guesswork. |
 | `cold-call-openers` | Open a cold call so the prospect stays on the line. |
 | `linkedin-post-generator` | Writes, rewrites and diagnoses LinkedIn posts, and plans around them, in six modules run alone or together. |
+| `ai-seo-blog-engine` | Sets up and runs an AI SEO blog that writes, checks and publishes posts on a schedule, with a human approving every post. |
 | `conference-outreach` | Turns events into pipeline: conference speakers, attendees, webinars and event ROI. |
 | `crm-data-health` | Diagnose, repair and keep fresh a B2B CRM's data in six modules, in a fixed order: measure first, fix companies before contacts, write to the CRM last and only with sign-off. |
 | `gtm-analytics-dashboard` | Design and build a bird's-eye analytics and health dashboard for an entire AI-automated GTM workflow, from intent finding and enrichment to email deliverability: the architecture heartbeat (which sources, APIs, MCP connections and agents are working or broken, which inboxes and LinkedIn senders are connected and warming, whether reps get reply alerts), the funnel (lead volume by source daily, weekly, monthly; fit, dedup and CRM overlap; campaign and channel performance), and reply analytics (positive and negative by campaign, bounces, patterns by location and topic). |
@@ -101,6 +102,11 @@ A few skills include small scripts. Each runs on your computer only when its ski
 
 | Script | What it does | Contacts |
 |---|---|---|
+| `ai-seo-blog-engine/scripts/bing_submit.py` | Submit live URLs to Bing with the Bing Webmaster Tools URL Submission API. | ssl.bing.com, www.example.com |
+| `ai-seo-blog-engine/scripts/clean_text.py` | Clean a blog post JSON before the gate. | None (runs on your computer only) |
+| `ai-seo-blog-engine/scripts/gate_check.py` | Pre-publish gate for one blog post (ai-seo-blog-engine). | None (runs on your computer only) |
+| `ai-seo-blog-engine/scripts/postpublish_check.py` | Check a published blog post on the test site or live. | None (runs on your computer only) |
+| `ai-seo-blog-engine/scripts/prepublish_diff.py` | Helper script for this skill | None (runs on your computer only) |
 | `account-activity-surge/scripts/build_surge_data.py` | Turn a cleaned activity log plus an account sheet into the surge dashboard JSON. | None (runs on your computer only) |
 | `account-activity-surge/scripts/post_surge_alert.py` | Post the weekly surge message to Slack through the bot's incoming webhook, or test the webhook. | hooks.slack.com |
 | `account-activity-surge/scripts/render_surge_dashboard.py` | Check a surge data file and put it into the dashboard template. | None (runs on your computer only) |

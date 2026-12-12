@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.2.11
+
+- ai-seo-blog-engine: new skill. Sets up and runs an AI SEO blog that plans keywords, writes posts from your own material, checks each one against 19 rules, humanizes it and publishes only what you approve. Webflow by default, with notes for other sites.
+- skillnut-start: catalogue row and menu entry for ai-seo-blog-engine.
+
 ## 0.2.10
 
 - buying-signals-playbook and gtm-automations: social and keyword listening now uses Apify (or Clay), replacing a listening tool that has shut down.
