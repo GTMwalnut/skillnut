@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.2.12
+
+- cold-email-inbox-setup: new skill. Takes newly bought outreach domains to inboxes ready to send cold email: checks each domain, plans the inboxes, writes a step-by-step setup guide for the domain owner (Google Workspace first, Microsoft 365 covered) and verifies SPF, DKIM, DMARC and forwarding before warm-up.
+- skillnut-start: catalogue row and menu entry for cold-email-inbox-setup.
+
 ## 0.2.11
 
 - ai-seo-blog-engine: new skill. Sets up and runs an AI SEO blog that plans keywords, writes posts from your own material, checks each one against 19 rules, humanizes it and publishes only what you approve. Webflow by default, with notes for other sites.

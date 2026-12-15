@@ -1,6 +1,6 @@
 # Skillnut: GTM and Marketing Skills
 
-47 free Agent Skills for go-to-market and marketing, built by GTM Walnut from real client work. Each one is a guided run: it asks a few questions, shows a plan, and does the work with you. Read-only by default; nothing is sent or written without your yes.
+48 free Agent Skills for go-to-market and marketing, built by GTM Walnut from real client work. Each one is a guided run: it asks a few questions, shows a plan, and does the work with you. Read-only by default; nothing is sent or written without your yes.
 
 Works in Claude Code, Claude.ai, Claude Desktop, Cursor, Codex and any agent that reads SKILL.md.
 
@@ -35,7 +35,7 @@ The core GTM skills, plus a guide that points you to the right one: ICP, cold ca
 | `gtm-analytics-dashboard` | Design and build a bird's-eye analytics and health dashboard for an entire AI-automated GTM workflow, from intent finding and enrichment to email deliverability: the architecture heartbeat (which sources, APIs, MCP connections and agents are working or broken, which inboxes and LinkedIn senders are connected and warming, whether reps get reply alerts), the funnel (lead volume by source daily, weekly, monthly; fit, dedup and CRM overlap; campaign and channel performance), and reply analytics (positive and negative by campaign, bounces, patterns by location and topic). |
 | `meeting-to-training-doc` | Turns a recorded walkthrough, demo, onboarding call, or training session into a linear, illustrated training document. |
 
-### GTM Engineering: Outbound Pipeline (21)
+### GTM Engineering: Outbound Pipeline (22)
 
 Everything from the market list to the booked meeting: targeting, buying signals, copy, campaign upload, deliverability and replies.
 
@@ -59,6 +59,7 @@ Everything from the market list to the booked meeting: targeting, buying signals
 | `local-business-outbound` | Runs the end-to-end cold email play for local businesses found through Google listings (restaurants, shops, clinics, trades), whose owners B2B databases barely cover. |
 | `construction-project-outreach` | Turns construction project-bid database exports (ConstructConnect, Dodge, BuildCentral and similar) into cold email and LinkedIn outreach to the owners, developers, architects, construction managers and general contractors on upcoming projects. |
 | `email-deliverability-metrics-and-dashboard` | Cold-email deliverability, practice and measurement. |
+| `cold-email-inbox-setup` | Takes newly bought outreach domains to inboxes that are ready to send cold email, the way inbox providers such as ScaledMail set them up. |
 | `ai-responder` | Handle everything that happens after a cold email or LinkedIn message is sent, as a drafts-only AI responder with a human approving every send. |
 | `campaign-reply-insights` | Analyzes cold email and LinkedIn campaign replies to learn what is working, and makes sure good replies get answered. |
 | `outbound-meetings-forecast` | Forecasts how many meetings outbound will book against a commitment (for example 10 meetings a month for a client, or a team's quarterly target), from live numbers. |

@@ -95,6 +95,7 @@ Close with one line: *"Come back here any time you are not sure which skill to r
 | campaign-send-checklist | One pre-send check for a campaign list: removes people first, polishes last. Also always-on guardrails for automated pipelines |
 | email-and-linkedin-sequencer-lead-upload | Builds and loads outreach campaigns from a personalized lead list; migrates leads, LinkedIn campaigns and senders |
 | email-linkedin-orchestrator | Makes a separate email sequencer and LinkedIn tool run as one multichannel sequence, built with n8n |
+| cold-email-inbox-setup | Takes new outreach domains to sending-ready inboxes: domain check, inbox plan, DNS setup guide, verification |
 | email-deliverability-metrics-and-dashboard | Cold email deliverability: the practice, the numbers and a dashboard |
 | ai-responder | Drafts replies to cold email and LinkedIn responses, with a human approving every send |
 | campaign-reply-insights | Analyzes campaign replies to learn what works, and makes sure good replies get answered |
@@ -126,7 +127,7 @@ Close with one line: *"Come back here any time you are not sure which skill to r
 - A: icp-builder, tam-list-builder, outbound-targeting, icp-fit-filter, email-data-provider-waterfall, local-business-outbound, construction-project-outreach.
 - B: buying-signals-playbook, account-activity-surge, signal-to-crm-prospecting, reo-to-email-bison-and-heyreach, champion-change-campaign.
 - C: copywriting-messaging, proof-points-by-industry, cold-call-openers, sales-call-insights.
-- D: crm-overlap-check, campaign-send-checklist, email-and-linkedin-sequencer-lead-upload, email-linkedin-orchestrator, email-deliverability-metrics-and-dashboard, ai-responder.
+- D: crm-overlap-check, campaign-send-checklist, email-and-linkedin-sequencer-lead-upload, email-linkedin-orchestrator, cold-email-inbox-setup, email-deliverability-metrics-and-dashboard, ai-responder.
 - E: conference-outreach.
 - F: hubspot-implementation-playbook, attio-implementation-playbook, crm-data-health, lead-and-account-scoring, crm-outreach-sync-and-manual-upload.
 - G: n8n-gtme-playbooks, gtm-automations, claude-code-outbound-pipeline, crm-agent-autopilot.
