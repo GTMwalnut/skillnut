@@ -291,6 +291,59 @@ footer .made svg { height: 22px; width: auto; }   /* GTM Walnut wordmark keeps i
 .gate-hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
 .gate-done .pill { margin-top: 18px; }
 @media (max-width: 600px) { .gate { padding: 24px 20px; } .gate-row { flex-direction: column; } .gate-row .pill { width: 100%; } }
+
+/* the skill map takes the space; the install steps move into a slim column */
+.hero { grid-template-columns: minmax(264px, .37fr) minmax(0, 1fr); gap: clamp(24px, 3vw, 40px); }
+.hero h1 { font-size: clamp(27px, 2.3vw, 31px); line-height: 1.06; margin-top: 14px; }
+.ways > li, .ways > li.inline { grid-template-columns: 20px minmax(0, 1fr); column-gap: 9px; padding: 10px 11px; }
+.ways { margin-top: 14px; border-radius: 12px; }
+.ways > li::before { width: 20px; height: 20px; font-size: 11px; }
+.ways b { font-size: 13.5px; }
+.ways .how { font-size: 12px; line-height: 1.4; }
+.ways .opt { margin-top: 6px; }
+.ways .opt .bar { margin-top: 6px; min-height: 38px; border-radius: 9px; padding: 4px 4px 4px 9px; }
+.ways .go { width: 28px; height: 28px; border-radius: 7px; }
+.ways .pill-sm { height: 30px; padding: 0 11px; font-size: 12.5px; }
+.ways > li.inline .do { grid-column: 2; grid-row: auto; margin-top: 6px; }
+.ways .opt.row { flex-direction: column; align-items: flex-start; gap: 6px; padding-top: 8px; }
+.hero .bar { padding-left: 10px; gap: 6px; }
+.hero .bar pre { font-size: 10.8px; letter-spacing: -.02em; }
+@media (min-width: 961px) { .hero .bar pre { white-space: pre-wrap; } }
+@media (max-width: 960px) { .hero .bar pre { font-size: 12.5px; } }
+.hero-side .sub { font-size: 14px; }
+.brain { background: #13121b; display: flex; flex-direction: column; }
+.brain-stage { height: clamp(460px, 66vh, 580px); background: radial-gradient(60% 60% at 50% 50%, #2a2552, #13121b); }
+.brain-stage iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; opacity: 0; transition: opacity .6s; }
+.brain-stage iframe.on { opacity: 1; }
+.brain-head { padding: 8px 8px 8px 18px; }
+.brain-full { height: 32px; padding: 0 12px; border: 0; border-radius: 8px; background: rgba(255,255,255,.1); color: #ece9e4; font: 500 13px/1 var(--sans); cursor: pointer; }
+.brain-full:hover { background: rgba(255,255,255,.18); }
+.brain:fullscreen, .brain.full { border-radius: 0; }
+.brain.full { position: fixed; inset: 0; z-index: 60; max-width: none; }
+.brain:fullscreen .brain-stage, .brain.full .brain-stage { height: auto; flex: 1; }
+.brain-tap { display: none; }
+@media (max-width: 960px) { .hero { grid-template-columns: minmax(0, 1fr); } .brain { max-width: none; } }
+@media (max-width: 700px) { .brain-stage { height: 420px; } .brain:not(.full) .brain-tap { display: block; position: absolute; inset: 0; width: 100%; border: 0; background: linear-gradient(transparent 62%, #13121b 92%); color: #fff; font: 540 16px/1 var(--sans); padding: 370px 0 0; } }
+
+/* option 2: headline, then the two steps side by side, then a smaller map in the centre */
+@media (min-width: 961px) {
+  .hero { grid-template-columns: minmax(0, 1fr); gap: 14px; padding-top: 10px; }
+  .hero-copy { text-align: center; }
+  .hero h1 { font-size: clamp(32px, 3.2vw, 42px); margin-top: 6px; }
+  .ways { display: grid; grid-template-columns: minmax(0, 2.5fr) minmax(0, 1fr); text-align: left; margin-top: 14px; }
+  .ways > li { padding: 12px 14px; }
+  .ways > li:first-child { grid-template-columns: 20px minmax(0, 1.15fr) minmax(0, 1fr); column-gap: 10px; }
+  .ways > li:first-child > b { grid-column: 2 / -1; }
+  .ways > li:first-child > .opt { grid-column: 2; }
+  .ways > li:first-child > .opt.row { grid-column: 3; border-top: 0; border-left: 1px dashed var(--mist); padding: 0 0 0 16px; margin-left: 6px; justify-content: space-between; }
+  .ways > li + li { border-top: 0; border-left: 1px solid var(--mist); }
+  .hero .bar pre { white-space: pre; font-size: 12px; }
+  .hero-side { align-items: center; gap: 10px; }
+  .hero-side .sub { max-width: none; text-align: center; font-size: clamp(11.5px, .95vw, 13px); line-height: 1.5; }
+  .brain { width: 100%; max-width: 860px; }
+  .brain-stage { height: clamp(345px, calc(100vh - 384px), 520px); }
+  .brain.full, .brain:fullscreen { max-width: none; }
+}
 </style>
 <script>document.documentElement.classList.add("js")</script>
 </head>
@@ -313,7 +366,6 @@ footer .made svg { height: 22px; width: auto; }   /* GTM Walnut wordmark keeps i
 <main id="top">
 <section class="hero wrap">
  <div class="hero-copy">
-  <a class="badge" href="#shelf"><b>New</b>All 48 skills, free</a>
   <h1>Our GTM playbook, now a one-line install.</h1>
   <ol class="ways" id="get" aria-label="Two ways to get the skills">
     <li><b>Get all 48 skills, free</b>
@@ -326,12 +378,27 @@ footer .made svg { height: 22px; width: auto; }   /* GTM Walnut wordmark keeps i
   </ol>
  </div>
  <div class="hero-side">
-  <p class="sub">A skill is a set of written instructions that teaches Claude a GTM job, like building a target list, writing cold emails or cleaning up your CRM. You ask in plain words, and Claude follows the same steps we use with our clients.</p>
- <figure class="brain" aria-label="Graph of the GTM Walnut playbooks: 48 skills in 3 groups, linked the way we run them">
-  <div class="brain-head"><span>gtm-walnut / brain</span><span class="chip" style="background:rgba(255,255,255,.08);color:#b9b4ad">Live</span></div>
-  <div class="brain-stage"><div class="liquid-still" aria-hidden="true"></div><canvas id="liquid" aria-hidden="true"></canvas><canvas id="brain3d" aria-hidden="true"></canvas></div>
-  <script type="application/json" id="brain-data">[{"pack": "Core GTM", "skills": ["ICP Builder", "Cold Call Openers", "LinkedIn Post Generator", "AI SEO Blog Engine", "Conference Outreach", "CRM Data Health", "GTM Analytics Dashboard", "Meeting to Training Doc"]}, {"pack": "Outbound Pipeline", "skills": ["TAM List Builder", "Outbound Targeting", "ICP Fit Filter", "Email Data Provider Waterfall", "Buying Signals Playbook", "Account Activity Surge", "Signal to CRM Prospecting", "Reo to Email Bison and HeyReach", "Champion Change Campaign", "Copywriting Messaging", "Proof Points by Industry", "Campaign Send Checklist", "CRM Overlap Check", "Email and LinkedIn Sequencer Lead Upload", "Email LinkedIn Orchestrator", "Local Business Outbound", "Construction Project Outreach", "Email Deliverability Metrics and Dashboard", "Cold Email Inbox Setup", "AI Responder", "Campaign Reply Insights", "Outbound Meetings Forecast"]}, {"pack": "RevOps", "skills": ["HubSpot Implementation Playbook", "Attio Implementation Playbook", "Lead and Account Scoring", "Lead Attribution Analysis", "CRM Outreach Sync and Manual Upload", "n8n GTME Playbooks", "GTM Automations", "Claude Code Outbound Pipeline", "CRM Agent Autopilot", "GTM Strategy Plan", "Sales Call Insights", "LinkedIn Ads Program", "Partner and Creator Programs", "Agency Back Office", "Client Case Study Builder", "Long Video to YouTube Shorts", "Voiceover Promo Shorts"]}]</script>
+  <p class="sub">A skill is a set of written instructions that teaches Claude a GTM job, like building a target list, writing cold emails, cleaning up your CRM and uploading leads to a campaign.</p>
+ <figure class="brain" id="skillmap" aria-label="Map of the skills">
+  <div class="brain-head"><span>gtm-walnut / skills</span><button class="brain-full" type="button">Full screen</button></div>
+  <div class="brain-stage"><iframe title="Interactive map of the skills. Hover over a robot to open its skills, and over a skill to see its steps." data-src="skill-map.html"></iframe><button class="brain-tap" type="button">Tap to explore the skills</button></div>
  </figure>
+ <script>
+ (function () {   // the map loads after the page itself, so it never slows the first view
+   var f = document.getElementById("skillmap"), i = f.querySelector("iframe"), b = f.querySelector(".brain-full");
+   i.onload = function () { if (i.src) i.classList.add("on"); };
+   var load = function () { setTimeout(function () { i.src = i.dataset.src; }, 150); };
+   if (document.readyState === "complete") load(); else addEventListener("load", load);
+   var on = function () { return document.fullscreenElement === f || f.classList.contains("full"); };
+   var label = function () { b.textContent = on() ? "Close" : "Full screen"; };
+   var plain = function (v) { f.classList.toggle("full", v); document.body.style.overflow = v ? "hidden" : ""; label(); };
+   var open = function () { if (innerWidth > 700 && f.requestFullscreen) f.requestFullscreen().catch(function () { plain(true); }); else plain(true); };
+   b.onclick = function () { if (!on()) open(); else if (document.fullscreenElement) document.exitFullscreen(); else plain(false); };
+   f.querySelector(".brain-tap").onclick = open;
+   document.addEventListener("fullscreenchange", label);
+   addEventListener("keydown", function (e) { if (e.key === "Escape" && f.classList.contains("full")) plain(false); });
+ })();
+ </script>
  </div>
 </section>
 
