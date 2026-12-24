@@ -46,7 +46,7 @@ Only recommend the skills in the catalogue below, and never name a skill that is
 > | G | Automate GTM work (n8n, Claude Code, AI agents) |
 > | H | See what is working: dashboards, attribution, reply analysis, meetings forecast |
 > | I | Content and ads: LinkedIn posts and ads, case studies, YouTube Shorts, training docs |
-> | J | Plan and grow: GTM strategy, partner programs, agency admin |
+> | J | Plan and grow: GTM strategy, partner programs, client onboarding, agency admin |
 >
 > Reply with a letter, or just describe it in a sentence.
 
@@ -91,6 +91,7 @@ Close with one line: *"Come back here any time you are not sure which skill to r
 | proof-points-by-industry | Turns case studies into an industry proof matrix and pulls the right proof into outreach |
 | cold-call-openers | Nine word-for-word openers by prep level, delivery rules, a two-week A/B test |
 | sales-call-insights | Mines recorded sales calls for the exact words buyers use, then turns them into outreach |
+| campaign-instructions-agent | Runs a campaign from the reason behind it to a finished draft: brief, list, checks, copy and upload, using the other skills in the right order. Also retargeting, refills and relaunches |
 | crm-overlap-check | Cleans a campaign list against the CRM before launch: live deals, active conversations, closed-lost |
 | campaign-send-checklist | One pre-send check for a campaign list: removes people first, polishes last. Also always-on guardrails for automated pipelines |
 | email-and-linkedin-sequencer-lead-upload | Builds and loads outreach campaigns from a personalized lead list; migrates leads, LinkedIn campaigns and senders |
@@ -121,22 +122,25 @@ Close with one line: *"Come back here any time you are not sure which skill to r
 | meeting-to-training-doc | Turns a recorded walkthrough, demo or training call into an illustrated step-by-step document |
 | gtm-strategy-plan | Writes an AI-led GTM strategy plan: a diagnosis, the one constraint and numbered decisions |
 | partner-and-creator-programs | Builds and runs partner, affiliate and creator programs for a B2B SaaS company |
+| client-onboarding-agent | Onboards a new client from signed contract to ready-to-launch: tools sheet, emails, kickoff, inboxes, access, ICP intake and tracker |
 | agency-back-office | Runs the contracts and money admin of a small GTM, outbound or RevOps agency |
 
 **Menu to skills:**
 - A: icp-builder, tam-list-builder, outbound-targeting, icp-fit-filter, email-data-provider-waterfall, local-business-outbound, construction-project-outreach.
 - B: buying-signals-playbook, account-activity-surge, signal-to-crm-prospecting, reo-to-email-bison-and-heyreach, champion-change-campaign.
 - C: copywriting-messaging, proof-points-by-industry, cold-call-openers, sales-call-insights.
-- D: crm-overlap-check, campaign-send-checklist, email-and-linkedin-sequencer-lead-upload, email-linkedin-orchestrator, cold-email-inbox-setup, email-deliverability-metrics-and-dashboard, ai-responder.
+- D: campaign-instructions-agent, crm-overlap-check, campaign-send-checklist, email-and-linkedin-sequencer-lead-upload, email-linkedin-orchestrator, cold-email-inbox-setup, email-deliverability-metrics-and-dashboard, ai-responder.
 - E: conference-outreach.
 - F: hubspot-implementation-playbook, attio-implementation-playbook, crm-data-health, lead-and-account-scoring, crm-outreach-sync-and-manual-upload.
 - G: n8n-gtme-playbooks, gtm-automations, claude-code-outbound-pipeline, crm-agent-autopilot.
 - H: gtm-analytics-dashboard, lead-attribution-analysis, campaign-reply-insights, outbound-meetings-forecast.
 - I: linkedin-post-generator, ai-seo-blog-engine, client-case-study-builder, linkedin-ads-program, long-video-to-youtube-shorts, voiceover-promo-shorts, meeting-to-training-doc.
-- J: gtm-strategy-plan, partner-and-creator-programs, agency-back-office.
+- J: gtm-strategy-plan, partner-and-creator-programs, client-onboarding-agent, agency-back-office.
 
 **Common paths:**
 - New to outbound: icp-builder, then tam-list-builder, then copywriting-messaging.
+- New campaign, not sure where to begin: campaign-instructions-agent. It runs the others in order.
+- New client signed: client-onboarding-agent, then icp-builder, then campaign-instructions-agent.
 - List to launch: icp-fit-filter, then crm-overlap-check, then campaign-send-checklist.
 - Replies coming in: ai-responder, then campaign-reply-insights.
 - Messy CRM: crm-data-health, then gtm-analytics-dashboard to watch it.

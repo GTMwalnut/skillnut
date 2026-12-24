@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.2.13
+
+- campaign-instructions-agent: new skill. Starts from the reason for a campaign (nine triggers, from cold outreach to retargeting), writes a one-page brief, then runs the list, check, copy and upload skills in the right order. Ends with campaigns in draft and a README.
+- client-onboarding-agent: new skill. Takes a new client from signed contract to ready-to-launch: tools sheet, onboarding email, kickoff agenda, inbox and LinkedIn setup, access list, tracker, and a 25-question ICP questionnaire as a Word file or Google Doc.
+- skillnut-start: catalogue rows, menu entries and two common paths for both.
+
 ## 0.2.12
 
 - cold-email-inbox-setup: new skill. Takes newly bought outreach domains to inboxes ready to send cold email: checks each domain, plans the inboxes, writes a step-by-step setup guide for the domain owner (Google Workspace first, Microsoft 365 covered) and verifies SPF, DKIM, DMARC and forwarding before warm-up.

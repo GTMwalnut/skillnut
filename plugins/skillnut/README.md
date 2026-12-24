@@ -1,6 +1,6 @@
 # Skillnut: GTM and Marketing Skills
 
-46 free GTM and marketing skills by GTM Walnut: ICP and target lists, buying signals, cold email and LinkedIn outreach, CRM and RevOps, automation, dashboards, content and ads.
+50 free GTM and marketing skills by GTM Walnut: ICP and target lists, buying signals, cold email and LinkedIn outreach, CRM and RevOps, automation, dashboards, content and ads.
 
 Each skill is a guided run, built from real client work: it asks a few questions, shows a plan, and does the work with you. Read-only by default; nothing is sent or written without your yes.
 
@@ -31,7 +31,7 @@ The core GTM skills, plus a guide that points you to the right one: ICP, cold ca
 | `gtm-analytics-dashboard` | Design and build a bird's-eye analytics and health dashboard for an entire AI-automated GTM workflow, from intent finding and enrichment to email deliverability: the architecture heartbeat (which sources, APIs, MCP connections and agents are working or broken, which inboxes and LinkedIn senders are connected and warming, whether reps get reply alerts), the funnel (lead volume by source daily, weekly, monthly; fit, dedup and CRM overlap; campaign and channel performance), and reply analytics (positive and negative by campaign, bounces, patterns by location and topic). |
 | `meeting-to-training-doc` | Turns a recorded walkthrough, demo, onboarding call, or training session into a linear, illustrated training document. |
 
-### GTM Engineering: Outbound Pipeline (22)
+### GTM Engineering: Outbound Pipeline (23)
 
 Everything from the market list to the booked meeting: targeting, buying signals, copy, campaign upload, deliverability and replies.
 
@@ -48,6 +48,7 @@ Everything from the market list to the booked meeting: targeting, buying signals
 | `champion-change-campaign` | Build a Champion Change (job-change) prospect list from your CRM, read-only. |
 | `copywriting-messaging` | The one copywriting skill for cold outreach, in six modules run alone or together. |
 | `proof-points-by-industry` | Turn a pile of case studies into an industry-indexed proof matrix, then pull the right proof into outreach so a pharma prospect hears a pharma story and a bank hears a bank story. |
+| `campaign-instructions-agent` | The campaign manager that runs the other outbound skills. |
 | `campaign-send-checklist` | One pre-send check for a campaign list, in five modules run alone or together, removing people first and polishing last. |
 | `crm-overlap-check` | Clean a campaign list against the user's CRM before launch: interactively walk them through removing every company in a live or won deal, every person already in an active conversation or who was on a closed-lost deal, anyone already in the system under the same name, and the team's close contacts. |
 | `email-and-linkedin-sequencer-lead-upload` | Builds and loads outreach campaigns from a personalized lead list. |
@@ -60,7 +61,7 @@ Everything from the market list to the booked meeting: targeting, buying signals
 | `campaign-reply-insights` | Analyzes cold email and LinkedIn campaign replies to learn what is working, and makes sure good replies get answered. |
 | `outbound-meetings-forecast` | Forecasts how many meetings outbound will book against a commitment (for example 10 meetings a month for a client, or a team's quarterly target), from live numbers. |
 
-### GTM Engineering & RevOps (17)
+### GTM Engineering & RevOps (18)
 
 The systems behind the selling: CRM setup in HubSpot or Attio, scoring and attribution, n8n and agent automations, GTM strategy and growth programs.
 
@@ -79,6 +80,7 @@ The systems behind the selling: CRM setup in HubSpot or Attio, scoring and attri
 | `sales-call-insights` | Mines recorded sales conversations (demos, discovery, pricing calls) for the exact language buyers use, then turns it into outreach that gets replies. |
 | `linkedin-ads-program` | Plan, launch and run a B2B LinkedIn Ads program end to end, in five modules. |
 | `partner-and-creator-programs` | Build and run a partner and affiliate program and a creator program for a B2B SaaS company, or the agency running its growth, in seven modules. |
+| `client-onboarding-agent` | Onboards a new outbound or GTM client from signed contract to ready-to-launch. |
 | `agency-back-office` | Run the contracts and the money admin of a small GTM, outbound or RevOps agency or consultancy, in eight modules. |
 | `client-case-study-builder` | Turns a finished or running client engagement into a publishable case study, built from evidence rather than memory. |
 | `long-video-to-youtube-shorts` | Turns long-form videos (YouTube, Tella, Loom, Riverside, Descript, Zoom, or a local file) into 15 to 20 second vertical YouTube Shorts and publishes them. |
@@ -111,6 +113,7 @@ A few skills include small scripts. Each runs on your computer only when its ski
 | `account-activity-surge/scripts/build_surge_data.py` | Turn a cleaned activity log plus an account sheet into the surge dashboard JSON. | None (runs on your computer only) |
 | `account-activity-surge/scripts/post_surge_alert.py` | Post the weekly surge message to Slack through the bot's incoming webhook, or test the webhook. | hooks.slack.com |
 | `account-activity-surge/scripts/render_surge_dashboard.py` | Check a surge data file and put it into the dashboard template. | None (runs on your computer only) |
+| `client-onboarding-agent/scripts/build_icp_questionnaire.py` | Turns a filled-in copy of icp-questionnaire-template.md into a Word file the client can complete. | None (runs on your computer only) |
 | `long-video-to-youtube-shorts/scripts/build_short.py` | Build a 1080x1920 Short: titles on top, content in the middle (top 70% together), camera strip in the bottom 30%. | None (runs on your computer only) |
 | `long-video-to-youtube-shorts/scripts/clean_metadata.py` | Clean YouTube upload text (title, description, tags) before it is published. | None (runs on your computer only) |
 | `long-video-to-youtube-shorts/scripts/transcript_words.py` | Read a YouTube auto-caption file (json3) and print word timings. | None (runs on your computer only) |
