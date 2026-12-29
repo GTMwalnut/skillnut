@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.14
+
+- attio-implementation-playbook: new section 3.9, loading a researched prospect list by API (workspace check, signals with evidence, duplicate checks, dry run, load five first, undo log, views). Connector tool map corrected: it can now create objects, attributes and views. Three API rows and two troubleshooting rows added.
+
 ## 0.2.13
 
 - campaign-instructions-agent: new skill. Starts from the reason for a campaign (nine triggers, from cold outreach to retargeting), writes a one-page brief, then runs the list, check, copy and upload skills in the right order. Ends with campaigns in draft and a README.
